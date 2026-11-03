@@ -186,57 +186,6 @@
     margin-bottom:1rem;
     line-height:1.1;
   }
-  /* KEYPAD HINT — sezione interna al keycode-box, sotto le istruzioni */
-  .keycode-box .keypad-hint{
-    margin-top:1rem;
-    padding-top:0.95rem;
-    border-top:1px solid rgba(0,0,0,0.08);
-  }
-  .keypad-hint-row{
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    gap:12px;
-    flex-wrap:wrap;
-  }
-  .keypad-hint .note{
-    flex:0 1 165px;
-    font-size:0.75rem;
-    color:#555;
-    line-height:1.4;
-    text-align:left;
-    margin:0;
-  }
-  .keypad-hint .note strong{ color:var(--testo-scuro); }
-  .keypad-diagram{
-    display:grid;
-    grid-template-columns:repeat(3, 32px);
-    grid-auto-rows:32px;
-    gap:4px;
-    flex-shrink:0;
-  }
-  .keypad-key{
-    display:flex; align-items:center; justify-content:center;
-    background:#f2f2f7;
-    border:1px solid rgba(0,0,0,0.08);
-    border-radius:7px;
-    font-family:'Michroma', sans-serif;
-    font-size:0.75rem; font-weight:500;
-    color:var(--testo-scuro);
-  }
-  .keypad-key.k-c{ color:#8a8a8f; background:#ececf1; }
-  .keypad-key.k-e{
-    background:linear-gradient(180deg, #c9924a 0%, #a87a3a 100%);
-    color:#fff;
-    border-color:rgba(0,0,0,0.12);
-    box-shadow:0 2px 6px rgba(176,131,85,0.4);
-  }
-  @media print{
-    .keycode-box .keypad-hint{ margin-top:0.5rem !important; padding-top:0.4rem !important; }
-    .keypad-hint .note{ font-size:0.7rem !important; flex-basis:170px !important; }
-    .keypad-diagram{ grid-template-columns:repeat(3, 28px); grid-auto-rows:28px; gap:3px; }
-    .keypad-key{ font-size:0.65rem !important; border-radius:5px !important; }
-  }
   .keycode-box ol{
     list-style:none;
     display:flex; flex-direction:column; gap:0.3rem;
@@ -363,8 +312,8 @@
 
   @media print{
     @page{ size:A4; margin:8mm; }
-    html{ font-size:6.3px; }
-    header, .video-cta-wrap, .video-modal, #checkinVideoModal, .hero .eyebrow, .hero p{ display:none !important; }
+    html{ font-size:8px; }
+    header, .video-cta-wrap, .video-modal, #checkinVideoModal, .hero .eyebrow, .hero p, .safe-demo-video{ display:none !important; }
     body{ background:#fff; }
     main{ max-width:100% !important; padding:0 !important; }
     .hero{ background:#fff !important; color:#000 !important; padding:0.3rem 0 0.6rem !important; }
@@ -542,30 +491,20 @@
     <p data-i18n="ci_s3_b">Subito a destra trovate la porta con il logo InternoUno 🚪. Accanto c'è la cassetta di sicurezza con le vostre chiavi.</p>
     <div class="step-photos">
       <img src="/assets/checkin-step3-porta-cassetta.jpg" alt="Porta InternoUno con cassetta di sicurezza a fianco" loading="lazy">
-      <video class="safe-demo-video" muted autoplay loop playsinline webkit-playsinline preload="auto" style="width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:10px; display:block;">
+      <img src="/assets/checkin-cassaforte.jpg" alt="Cassetta di sicurezza con il tastierino numerico" loading="lazy">
+      <video class="safe-demo-video" muted autoplay loop playsinline webkit-playsinline preload="auto" style="width:100%; max-width:420px; margin:0 auto; grid-column:1/-1; aspect-ratio:4/3; object-fit:cover; border-radius:10px; display:block;">
         <source src="/assets/checkin-cassaforte-demo.mp4" type="video/mp4">
       </video>
     </div>
 
     <div class="keycode-box">
       <div class="label" data-i18n="ci_keycode_label">Codice cassetta di sicurezza</div>
-      <div class="code">3044 + E</div>
+      <div class="code">3044 + B</div>
       <ol>
         <li data-i18n="ci_keycode_1">Digitate 3-0-4-4</li>
-        <li data-i18n="ci_keycode_2">Premete E (in basso a destra)</li>
+        <li data-i18n="ci_keycode_2">Premete B (in basso a destra)</li>
         <li data-i18n="ci_keycode_3">Girate la manopola in senso orario</li>
       </ol>
-      <div class="keypad-hint">
-        <div class="keypad-hint-row">
-          <div class="keypad-diagram">
-            <div class="keypad-key">1</div><div class="keypad-key">2</div><div class="keypad-key">3</div>
-            <div class="keypad-key">4</div><div class="keypad-key">5</div><div class="keypad-key">6</div>
-            <div class="keypad-key">7</div><div class="keypad-key">8</div><div class="keypad-key">9</div>
-            <div class="keypad-key k-c">C</div><div class="keypad-key">0</div><div class="keypad-key k-e">E</div>
-          </div>
-          <div class="note" data-i18n="ci_keycode_keypad" data-i18n-html>Se per l'usura i tasti sono poco leggibili, seguite questo schema. Il tasto <strong>E</strong> è in basso a destra 👈</div>
-        </div>
-      </div>
     </div>
 
     <h3 style="font-family:'Fraunces',serif; font-size:1rem; margin-bottom:0.7rem;" data-i18n="ci_inbox_title">Cosa trovate nella cassetta</h3>
@@ -636,10 +575,9 @@ window.IU_I18N.it = Object.assign(window.IU_I18N.it || {}, {
   ci_s3_step: 'Terzo passo',
   ci_s3_h: '🔒 La cassetta delle chiavi',
   ci_s3_b: 'Subito a destra trovate la porta con il logo InternoUno 🚪. Accanto c\'è la cassetta di sicurezza con le vostre chiavi.',
-  ci_keycode_keypad: 'Se per l\'usura i tasti sono poco leggibili, seguite questo schema. Il tasto <strong>E</strong> è in basso a destra 👈',
   ci_keycode_label: 'Codice cassetta di sicurezza',
   ci_keycode_1: 'Digitate 3-0-4-4',
-  ci_keycode_2: 'Premete E (in basso a destra)',
+  ci_keycode_2: 'Premete B (in basso a destra)',
   ci_keycode_3: 'Girate la manopola in senso orario',
   ci_demo_caption: 'Il video mostra il gesto — il codice esatto è quello scritto sopra.',
   ci_inbox_title: 'Cosa trovate nella cassetta',
@@ -681,10 +619,9 @@ window.IU_I18N.en = Object.assign(window.IU_I18N.en || {}, {
   ci_s3_step: 'Step Three',
   ci_s3_h: '🔒 The key box',
   ci_s3_b: 'Immediately on the right you will find our door with the InternoUno logo 🚪. Next to it is the security key box with your keys.',
-  ci_keycode_keypad: 'If the keys are hard to read due to wear, follow this layout. The <strong>E</strong> key is at the bottom right 👈',
   ci_keycode_label: 'Key box code',
   ci_keycode_1: 'Enter 3-0-4-4',
-  ci_keycode_2: 'Press E (bottom right)',
+  ci_keycode_2: 'Press B (bottom right)',
   ci_keycode_3: 'Turn the handle clockwise',
   ci_demo_caption: 'The video shows the motion — the exact code is written above.',
   ci_inbox_title: 'What you will find inside',
@@ -726,10 +663,9 @@ window.IU_I18N.es = Object.assign(window.IU_I18N.es || {}, {
   ci_s3_step: 'Tercer paso',
   ci_s3_h: '🔒 La caja de llaves',
   ci_s3_b: 'Justo a la derecha encontraréis nuestra puerta con el logo InternoUno 🚪. Al lado está la caja de seguridad con vuestras llaves.',
-  ci_keycode_keypad: 'Si por el uso las teclas son poco legibles, seguid este esquema. La tecla <strong>E</strong> está abajo a la derecha 👈',
   ci_keycode_label: 'Código de la caja de seguridad',
   ci_keycode_1: 'Introducid 3-0-4-4',
-  ci_keycode_2: 'Pulsad E (abajo derecha)',
+  ci_keycode_2: 'Pulsad B (abajo derecha)',
   ci_keycode_3: 'Girad la manivela en sentido horario',
   ci_demo_caption: 'El video muestra el gesto — el código exacto es el que está escrito arriba.',
   ci_inbox_title: 'Qué encontraréis dentro',
@@ -771,10 +707,9 @@ window.IU_I18N.fr = Object.assign(window.IU_I18N.fr || {}, {
   ci_s3_step: 'Troisième étape',
   ci_s3_h: '🔒 La boîte à clés',
   ci_s3_b: 'Immédiatement à droite, vous trouverez notre porte avec le logo InternoUno 🚪. À côté se trouve le coffre de sécurité avec vos clés.',
-  ci_keycode_keypad: 'Si les touches sont peu lisibles à cause de l\'usure, suivez ce schéma. La touche <strong>E</strong> est en bas à droite 👈',
   ci_keycode_label: 'Code du coffre à clés',
   ci_keycode_1: 'Composez 3-0-4-4',
-  ci_keycode_2: 'Appuyez sur E (en bas à droite)',
+  ci_keycode_2: 'Appuyez sur B (en bas à droite)',
   ci_keycode_3: 'Tournez la poignée dans le sens horaire',
   ci_demo_caption: 'La vidéo montre le geste — le code exact est celui écrit ci-dessus.',
   ci_inbox_title: 'Ce que vous trouverez à l\'intérieur',
@@ -816,10 +751,9 @@ window.IU_I18N.de = Object.assign(window.IU_I18N.de || {}, {
   ci_s3_step: 'Dritter Schritt',
   ci_s3_h: '🔒 Der Schlüsselkasten',
   ci_s3_b: 'Gleich rechts finden Sie unsere Tür mit dem InternoUno-Logo 🚪. Daneben befindet sich der Safe mit Ihren Schlüsseln.',
-  ci_keycode_keypad: 'Wenn die Tasten durch Abnutzung schwer lesbar sind, folgen Sie diesem Schema. Die <strong>E</strong>-Taste ist unten rechts 👈',
   ci_keycode_label: 'Code des Schlüsselkastens',
   ci_keycode_1: 'Geben Sie 3-0-4-4 ein',
-  ci_keycode_2: 'Drücken Sie E (unten rechts)',
+  ci_keycode_2: 'Drücken Sie B (unten rechts)',
   ci_keycode_3: 'Drehen Sie den Griff im Uhrzeigersinn',
   ci_demo_caption: 'Das Video zeigt die Bewegung — der genaue Code steht oben.',
   ci_inbox_title: 'Was Sie darin finden',
@@ -861,10 +795,9 @@ window.IU_I18N.pt = Object.assign(window.IU_I18N.pt || {}, {
   ci_s3_step: 'Terceiro passo',
   ci_s3_h: '🔒 A caixa de chaves',
   ci_s3_b: 'Logo à direita encontrará a nossa porta com o logótipo InternoUno 🚪. Ao lado está o cofre de segurança com as suas chaves.',
-  ci_keycode_keypad: 'Se as teclas estiverem pouco legíveis pelo uso, sigam este esquema. A tecla <strong>E</strong> está no canto inferior direito 👈',
   ci_keycode_label: 'Código da caixa de chaves',
   ci_keycode_1: 'Digite 3-0-4-4',
-  ci_keycode_2: 'Prima E (canto inferior direito)',
+  ci_keycode_2: 'Prima B (canto inferior direito)',
   ci_keycode_3: 'Rode o manípulo no sentido horário',
   ci_demo_caption: 'O vídeo mostra o gesto — o código exato é o que está escrito acima.',
   ci_inbox_title: 'O que vai encontrar lá dentro',
@@ -906,10 +839,9 @@ window.IU_I18N.zh = Object.assign(window.IU_I18N.zh || {}, {
   ci_s3_step: '第三步',
   ci_s3_h: '🔒 取钥匙箱',
   ci_s3_b: '进入后立即向右，您会看到带有 InternoUno 标志的门 🚪。旁边是密码安全箱，里面存放着您的钥匙。',
-  ci_keycode_keypad: '如果按键因磨损难以辨认，请参考此布局。<strong>E</strong> 键位于右下角 👈',
   ci_keycode_label: '安全箱密码',
   ci_keycode_1: '输入 3-0-4-4',
-  ci_keycode_2: '按 E 键（右下角）',
+  ci_keycode_2: '按 B 键（右下角）',
   ci_keycode_3: '顺时针转动旋钮',
   ci_demo_caption: '视频展示的是动作示范——准确密码请参见上方文字。',
   ci_inbox_title: '箱内物品说明',
