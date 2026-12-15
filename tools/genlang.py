@@ -118,3 +118,6 @@ def main():
     open(ROOT+'/sitemap.xml','w',encoding='utf-8').write('\n'.join(S)+'\n')
     print('chiavi mancanti:',sorted(missing))
 main()
+
+# rigenera anche le pagine 'vicino a' e le loro voci in sitemap
+subprocess.run(['python3',os.path.join(ROOT,'tools','genvicino.py')],check=True)

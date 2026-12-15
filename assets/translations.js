@@ -136,9 +136,9 @@ window.IU_I18N = {
     ds_h_mezzi:"🚆 Con i mezzi pubblici",
     ds_h_parcheggio:"🅿️ Parcheggio",
     ds_h_taxi:"🚕 Taxi / Transfer aeroporto",
-    ds1_mezzi1:"Se arrivi in treno e puoi scendere a Stazione Tiburtina, siamo a circa 600 metri (15 minuti a piedi o 5 minuti con gli autobus 490 o 495).",
+    ds1_mezzi1:"Se arrivi in treno e puoi scendere a Stazione Tiburtina, siamo a circa 1 km (15 minuti a piedi o 5 minuti con gli autobus 490 o 495).",
     ds1_mezzi2:"Se il tuo treno ferma solo a Stazione Termini, prendi la metro linea B fino a Piazza Bologna: da lì siamo a circa 700 metri (10 minuti a piedi).",
-    ds1_mezzi3:"Siamo anche vicini alla stazione degli autobus TIBUS, a circa 400 metri (10 minuti a piedi).",
+    ds1_mezzi3:"Siamo anche vicini alla stazione degli autobus TIBUS, a circa 700 metri (10 minuti a piedi).",
     ds1_parcheggio:"Convenzione con un garage a pochi metri dalla struttura, al costo di 25€ al giorno. In alternativa, di fronte alla struttura è spesso possibile trovare parcheggio gratuito.",
     ds1_taxi:"Servizio di transfer privato dagli aeroporti di Roma, 65€ fino a 4 persone. Per prenotarlo scrivici indicando aeroporto di arrivo, numero di volo e orario esatto.",
     ds2_mezzi1:"Se arrivi in treno alla Stazione Tiburtina, siamo proprio di fronte: basta attraversare la strada.",
@@ -309,6 +309,8 @@ window.IU_I18N = {
     ds_map_bologna:"Metro Piazza Bologna",
     ds_map_bologna_sub:"Linea B",
     ds_map_tibus:"Autostazione TIBUS",
+    vp_link1:"Vicino a Sapienza e Policlinico Umberto I →",
+    vp_link2:"Vicino alla Stazione Tiburtina e a TIBUS →",
     ds_map_tibus_sub:"Autobus a lunga percorrenza"
   },
   en: {
@@ -447,9 +449,9 @@ window.IU_I18N = {
     ds_h_mezzi:"🚆 By public transport",
     ds_h_parcheggio:"🅿️ Parking",
     ds_h_taxi:"🚕 Taxi / Airport transfer",
-    ds1_mezzi1:"If you arrive by train and can get off at Tiburtina Station, we are about 600 metres away (15 minutes on foot or 5 minutes on bus 490 or 495).",
+    ds1_mezzi1:"If you arrive by train and can get off at Tiburtina Station, we are about 1 km away (15 minutes on foot or 5 minutes on bus 490 or 495).",
     ds1_mezzi2:"If your train only stops at Termini Station, take Metro line B to Piazza Bologna: from there we are about 700 metres away (10 minutes on foot).",
-    ds1_mezzi3:"We are also near the TIBUS coach station, about 400 metres away (10 minutes on foot).",
+    ds1_mezzi3:"We are also near the TIBUS coach station, about 700 metres away (10 minutes on foot).",
     ds1_parcheggio:"Agreement with a garage a few metres from the property, at €25 per day. Alternatively, free parking is often available in front of the property.",
     ds1_taxi:"Private transfer service from Rome's airports, €65 for up to 4 people. To book it, message us with your arrival airport, flight number and exact time.",
     ds2_mezzi1:"If you arrive by train at Tiburtina Station, we are right across the street: just cross the road.",
@@ -620,6 +622,8 @@ window.IU_I18N = {
     ds_map_bologna:"Metro Piazza Bologna",
     ds_map_bologna_sub:"Line B",
     ds_map_tibus:"TIBUS Coach Station",
+    vp_link1:"Near Sapienza and Policlinico Umberto I →",
+    vp_link2:"Near Tiburtina Station and TIBUS →",
     ds_map_tibus_sub:"Long-distance coaches"
   },
   es: {
@@ -758,9 +762,9 @@ window.IU_I18N = {
     ds_h_mezzi:"🚆 En transporte público",
     ds_h_parcheggio:"🅿️ Aparcamiento",
     ds_h_taxi:"🚕 Taxi / Traslado aeropuerto",
-    ds1_mezzi1:"Si llegas en tren y puedes bajar en la estación de Tiburtina, estamos a unos 600 metros (15 minutos a pie o 5 minutos en los autobuses 490 o 495).",
+    ds1_mezzi1:"Si llegas en tren y puedes bajar en la estación de Tiburtina, estamos a aproximadamente 1 km (15 minutos a pie o 5 minutos en los autobuses 490 o 495).",
     ds1_mezzi2:"Si tu tren solo para en la estación de Termini, toma el metro línea B hasta Piazza Bologna: desde allí estamos a unos 700 metros (10 minutos a pie).",
-    ds1_mezzi3:"También estamos cerca de la estación de autobuses TIBUS, a unos 400 metros (10 minutos a pie).",
+    ds1_mezzi3:"También estamos cerca de la estación de autobuses TIBUS, a unos 700 metros (10 minutos a pie).",
     ds1_parcheggio:"Convenio con un garaje a pocos metros del alojamiento, por 25€ al día. Como alternativa, frente al alojamiento suele haber aparcamiento gratuito.",
     ds1_taxi:"Servicio de traslado privado desde los aeropuertos de Roma, 65€ hasta 4 personas. Para reservarlo, escríbenos indicando aeropuerto de llegada, número de vuelo y hora exacta.",
     ds2_mezzi1:"Si llegas en tren a la estación de Tiburtina, estamos justo enfrente: solo tienes que cruzar la calle.",
@@ -931,6 +935,8 @@ window.IU_I18N = {
     ds_map_bologna:"Metro Piazza Bologna",
     ds_map_bologna_sub:"Línea B",
     ds_map_tibus:"Estación de autobuses TIBUS",
+    vp_link1:"Cerca de la Sapienza y del Policlinico Umberto I →",
+    vp_link2:"Cerca de la estación Tiburtina y TIBUS →",
     ds_map_tibus_sub:"Autobuses de larga distancia"
   },
   fr: {
@@ -1069,9 +1075,9 @@ window.IU_I18N = {
     ds_h_mezzi:"🚆 En transports en commun",
     ds_h_parcheggio:"🅿️ Parking",
     ds_h_taxi:"🚕 Taxi / Transfert aéroport",
-    ds1_mezzi1:"Si vous arrivez en train et pouvez descendre à la gare de Tiburtina, nous sommes à environ 600 mètres (15 minutes à pied ou 5 minutes en bus 490 ou 495).",
+    ds1_mezzi1:"Si vous arrivez en train et pouvez descendre à la gare de Tiburtina, nous sommes à environ 1 km (15 minutes à pied ou 5 minutes en bus 490 ou 495).",
     ds1_mezzi2:"Si votre train ne s'arrête qu'à la gare de Termini, prenez le métro ligne B jusqu'à Piazza Bologna : de là, nous sommes à environ 700 mètres (10 minutes à pied).",
-    ds1_mezzi3:"Nous sommes aussi proches de la gare routière TIBUS, à environ 400 mètres (10 minutes à pied).",
+    ds1_mezzi3:"Nous sommes aussi proches de la gare routière TIBUS, à environ 700 mètres (10 minutes à pied).",
     ds1_parcheggio:"Accord avec un garage à quelques mètres de l'établissement, au prix de 25€ par jour. Sinon, on trouve souvent un stationnement gratuit devant l'établissement.",
     ds1_taxi:"Service de transfert privé depuis les aéroports de Rome, 65€ jusqu'à 4 personnes. Pour le réserver, écrivez-nous en indiquant l'aéroport d'arrivée, le numéro de vol et l'heure exacte.",
     ds2_mezzi1:"Si vous arrivez en train à la gare de Tiburtina, nous sommes juste en face : il suffit de traverser la rue.",
@@ -1242,6 +1248,8 @@ window.IU_I18N = {
     ds_map_bologna:"Métro Piazza Bologna",
     ds_map_bologna_sub:"Ligne B",
     ds_map_tibus:"Gare routière TIBUS",
+    vp_link1:"Près de la Sapienza et du Policlinico Umberto I →",
+    vp_link2:"Près de la gare Tiburtina et de TIBUS →",
     ds_map_tibus_sub:"Autocars longue distance"
   },
   de: {
@@ -1380,9 +1388,9 @@ window.IU_I18N = {
     ds_h_mezzi:"🚆 Mit öffentlichen Verkehrsmitteln",
     ds_h_parcheggio:"🅿️ Parken",
     ds_h_taxi:"🚕 Taxi / Flughafentransfer",
-    ds1_mezzi1:"Wenn Sie mit dem Zug ankommen und am Bahnhof Tiburtina aussteigen können, sind wir etwa 600 Meter entfernt (15 Minuten zu Fuß oder 5 Minuten mit dem Bus 490 oder 495).",
+    ds1_mezzi1:"Wenn Sie mit dem Zug ankommen und am Bahnhof Tiburtina aussteigen können, sind wir etwa 1 km entfernt (15 Minuten zu Fuß oder 5 Minuten mit dem Bus 490 oder 495).",
     ds1_mezzi2:"Wenn Ihr Zug nur am Bahnhof Termini hält, nehmen Sie die U-Bahn-Linie B bis Piazza Bologna: von dort sind wir etwa 700 Meter entfernt (10 Minuten zu Fuß).",
-    ds1_mezzi3:"Wir sind auch in der Nähe des Busbahnhofs TIBUS, etwa 400 Meter entfernt (10 Minuten zu Fuß).",
+    ds1_mezzi3:"Wir sind auch in der Nähe des Busbahnhofs TIBUS, etwa 700 Meter entfernt (10 Minuten zu Fuß).",
     ds1_parcheggio:"Vereinbarung mit einer Garage wenige Meter von der Unterkunft entfernt, für 25€ pro Tag. Alternativ gibt es vor der Unterkunft oft kostenlose Parkplätze.",
     ds1_taxi:"Privater Transferservice von den Flughäfen Roms, 65€ für bis zu 4 Personen. Zum Buchen schreiben Sie uns mit Ankunftsflughafen, Flugnummer und genauer Uhrzeit.",
     ds2_mezzi1:"Wenn Sie mit dem Zug am Bahnhof Tiburtina ankommen, sind wir direkt gegenüber: einfach die Straße überqueren.",
@@ -1553,6 +1561,8 @@ window.IU_I18N = {
     ds_map_bologna:"U-Bahn Piazza Bologna",
     ds_map_bologna_sub:"Linie B",
     ds_map_tibus:"Busbahnhof TIBUS",
+    vp_link1:"In der Nähe von Sapienza und Policlinico Umberto I →",
+    vp_link2:"In der Nähe von Bahnhof Tiburtina und TIBUS →",
     ds_map_tibus_sub:"Fernbusse"
   },
   pt: {
@@ -1691,9 +1701,9 @@ window.IU_I18N = {
     ds_h_mezzi:"🚆 Em transportes públicos",
     ds_h_parcheggio:"🅿️ Estacionamento",
     ds_h_taxi:"🚕 Táxi / Transfer aeroporto",
-    ds1_mezzi1:"Se chega de comboio e pode sair na estação de Tiburtina, estamos a cerca de 600 metros (15 minutos a pé ou 5 minutos nos autocarros 490 ou 495).",
+    ds1_mezzi1:"Se chega de comboio e pode sair na estação de Tiburtina, estamos a cerca de 1 km (15 minutos a pé ou 5 minutos nos autocarros 490 ou 495).",
     ds1_mezzi2:"Se o seu comboio só para na estação de Termini, apanhe o metro linha B até Piazza Bologna: a partir daí estamos a cerca de 700 metros (10 minutos a pé).",
-    ds1_mezzi3:"Estamos também perto da estação de autocarros TIBUS, a cerca de 400 metros (10 minutos a pé).",
+    ds1_mezzi3:"Estamos também perto da estação de autocarros TIBUS, a cerca de 700 metros (10 minutos a pé).",
     ds1_parcheggio:"Acordo com uma garagem a poucos metros do alojamento, por 25€ por dia. Em alternativa, em frente ao alojamento é frequente encontrar estacionamento gratuito.",
     ds1_taxi:"Serviço de transfer privado dos aeroportos de Roma, 65€ até 4 pessoas. Para reservar, escreva-nos indicando aeroporto de chegada, número de voo e hora exata.",
     ds2_mezzi1:"Se chega de comboio à estação de Tiburtina, estamos mesmo em frente: basta atravessar a rua.",
@@ -1864,6 +1874,8 @@ window.IU_I18N = {
     ds_map_bologna:"Metro Piazza Bologna",
     ds_map_bologna_sub:"Linha B",
     ds_map_tibus:"Estação de autocarros TIBUS",
+    vp_link1:"Perto da Sapienza e do Policlinico Umberto I →",
+    vp_link2:"Perto da estação Tiburtina e do TIBUS →",
     ds_map_tibus_sub:"Autocarros de longa distância"
   },
   zh: {
@@ -2002,9 +2014,9 @@ window.IU_I18N = {
     ds_h_mezzi:"🚆 公共交通",
     ds_h_parcheggio:"🅿️ 停车",
     ds_h_taxi:"🚕 出租车 / 机场接送",
-    ds1_mezzi1:"如果乘火车并能在蒂布尔蒂纳站下车，我们距此约600米（步行15分钟，或乘490或495路公交5分钟）。",
+    ds1_mezzi1:"如果乘火车并能在蒂布尔蒂纳站下车，我们距此约1公里（步行15分钟，或乘490或495路公交5分钟）。",
     ds1_mezzi2:"如果您的火车只停靠特米尼站，请乘B线地铁至波洛尼亚广场站：从那里到我们约700米（步行10分钟）。",
-    ds1_mezzi3:"我们也靠近TIBUS长途汽车站，约400米（步行10分钟）。",
+    ds1_mezzi3:"我们也靠近TIBUS长途汽车站，约700米（步行10分钟）。",
     ds1_parcheggio:"与距住所几米处的车库有合作，每天25欧元。此外，住所对面通常可找到免费停车位。",
     ds1_taxi:"提供从罗马各机场的私人接送服务，最多4人65欧元。预订请联系我们，并告知到达机场、航班号和确切时间。",
     ds2_mezzi1:"如果乘火车抵达蒂布尔蒂纳站，我们就在正对面：过条马路即到。",
@@ -2175,6 +2187,8 @@ window.IU_I18N = {
     ds_map_bologna:"波洛尼亚广场地铁站",
     ds_map_bologna_sub:"B线",
     ds_map_tibus:"TIBUS长途汽车站",
+    vp_link1:"靠近罗马第一大学（Sapienza）和翁贝托一世综合医院 →",
+    vp_link2:"靠近蒂布尔蒂纳火车站和TIBUS汽车站 →",
     ds_map_tibus_sub:"长途巴士"
   }
 };

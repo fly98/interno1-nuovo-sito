@@ -757,4 +757,20 @@
 <xhtml:link rel="alternate" hreflang="zh" href="https://interno1.it/zh/camera/camera-economy/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://interno1.it/camera/camera-economy/"/></url>
 <url><loc>https://interno1.it/roma/</loc><priority>0.6</priority></url>
+<url><loc>https://interno1.it/vicino-sapienza-policlinico/</loc><priority>0.6</priority>
+<xhtml:link rel="alternate" hreflang="it" href="https://interno1.it/vicino-sapienza-policlinico/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://interno1.it/en/near-sapienza-policlinico/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://interno1.it/vicino-sapienza-policlinico/"/></url>
+<url><loc>https://interno1.it/en/near-sapienza-policlinico/</loc><priority>0.6</priority>
+<xhtml:link rel="alternate" hreflang="it" href="https://interno1.it/vicino-sapienza-policlinico/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://interno1.it/en/near-sapienza-policlinico/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://interno1.it/vicino-sapienza-policlinico/"/></url>
+<url><loc>https://interno1.it/vicino-stazione-tiburtina-tibus/</loc><priority>0.6</priority>
+<xhtml:link rel="alternate" hreflang="it" href="https://interno1.it/vicino-stazione-tiburtina-tibus/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://interno1.it/en/near-tiburtina-station-tibus/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://interno1.it/vicino-stazione-tiburtina-tibus/"/></url>
+<url><loc>https://interno1.it/en/near-tiburtina-station-tibus/</loc><priority>0.6</priority>
+<xhtml:link rel="alternate" hreflang="it" href="https://interno1.it/vicino-stazione-tiburtina-tibus/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://interno1.it/en/near-tiburtina-station-tibus/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://interno1.it/vicino-stazione-tiburtina-tibus/"/></url>
 </urlset>
