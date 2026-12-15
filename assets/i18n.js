@@ -6,6 +6,7 @@
 
   // rileva la lingua: 1) scelta salvata  2) lingua browser  3) inglese
   function detectLang(){
+    if (window.IU_FORCE_LANG && LANGS.indexOf(window.IU_FORCE_LANG) !== -1) return window.IU_FORCE_LANG;
     try {
       var saved = localStorage.getItem(STORAGE_KEY);
       if (saved && LANGS.indexOf(saved) !== -1) return saved;

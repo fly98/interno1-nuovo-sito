@@ -1,0 +1,1133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>InternoUno — Guest House à Rome, Piazza Bologna / Tiburtina</title>
+<link rel="canonical" href="https://interno1.it/fr/">
+<meta name="description" content="InternoUno : guest house à Rome entre Piazza Bologna et la gare Tiburtina, à deux pas du métro B. Deux adresses, chambres rénovées, self check-in 24h/24. Depuis 2007.">
+<meta property="og:title" content="InternoUno — Guest House à Rome, Piazza Bologna / Tiburtina">
+<meta property="og:description" content="InternoUno : guest house à Rome entre Piazza Bologna et la gare Tiburtina, à deux pas du métro B. Deux adresses, chambres rénovées, self check-in 24h/24. Depuis 2007.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://interno1.it/fr/">
+<meta property="og:image" content="https://interno1.it/assets/hero-terrazza.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="InternoUno — Guest House à Rome, Piazza Bologna / Tiburtina">
+<meta name="twitter:description" content="InternoUno : guest house à Rome entre Piazza Bologna et la gare Tiburtina, à deux pas du métro B. Deux adresses, chambres rénovées, self check-in 24h/24. Depuis 2007.">
+<meta name="twitter:image" content="https://interno1.it/assets/hero-terrazza.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500&family=Michroma&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --notte:#14171C;
+    --notte-2:#1D2128;
+    --crema:#EFE7D6;
+    --legno:#B08355;
+    --testo-chiaro:#EDEAE2;
+    --testo-scuro:#26221B;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    font-family:'Inter', sans-serif;
+    background:var(--crema);
+    color:var(--testo-scuro);
+  }
+
+  header{
+    position:relative;
+    z-index:5;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:1.4rem 5vw;
+    color:var(--testo-chiaro);
+  }
+  header .logo{
+    display:flex;
+    align-items:center;
+    gap:0.6rem;
+  }
+  header .logo svg{
+    width:30px;
+    height:30px;
+    flex-shrink:0;
+  }
+  header .logo .wordmark{
+    font-family:'Michroma', sans-serif;
+    font-weight:400;
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+    font-size:1.05rem;
+    color:#fff;
+  }
+  header .logo .wordmark .accent{
+    color:#FF6628;
+  }
+  header nav{
+    display:flex; align-items:center; gap:1.8rem;
+    background:rgba(20,23,28,0.40);
+    backdrop-filter:blur(4px);
+    -webkit-backdrop-filter:blur(4px);
+    border-radius:30px;
+    padding:0.55rem 1.4rem;
+  }
+  header nav a{
+    color:var(--testo-chiaro);
+    text-decoration:none;
+    opacity:0.85;
+    font-family:'Michroma', sans-serif;
+    font-size:0.68rem;
+    text-transform:uppercase;
+    letter-spacing:0.05em;
+  }
+  header nav a.on{ opacity:1; color:#FF6628; }
+  header nav a.nav-cta{
+    display:inline-flex;
+    align-items:center;
+    background:#FF6628;
+    color:#fff;
+    opacity:1;
+    padding:0.4rem 0.95rem;
+    border-radius:18px;
+    line-height:1;
+  }
+  header nav a.nav-cta.on{ color:#fff; background:#e2571f; }
+  .menu-toggle{
+    display:none;
+    background:none;
+    border:none;
+    width:32px;
+    height:24px;
+    position:relative;
+    cursor:pointer;
+    padding:0;
+    z-index:20;
+  }
+  .menu-toggle span{
+    position:absolute;
+    left:0;
+    right:0;
+    height:2px;
+    background:#fff;
+    transition:transform .25s ease, opacity .25s ease;
+  }
+  .menu-toggle span:nth-child(1){ top:2px; }
+  .menu-toggle span:nth-child(2){ top:11px; }
+  .menu-toggle span:nth-child(3){ top:20px; }
+  .menu-toggle.open span:nth-child(1){ transform:translateY(9px) rotate(45deg); }
+  .menu-toggle.open span:nth-child(2){ opacity:0; }
+  .menu-toggle.open span:nth-child(3){ transform:translateY(-9px) rotate(-45deg); }
+
+  @media (max-width: 720px){
+    .menu-toggle{ display:block; }
+    header nav{
+      display:flex;
+      flex-direction:column;
+      gap:0;
+      position:fixed;
+      top:0; right:0;
+      width:min(78vw, 300px);
+      height:100vh;
+      max-height:100vh;
+      overflow-y:auto;
+      background:var(--notte);
+      backdrop-filter:none;
+      -webkit-backdrop-filter:none;
+      border-radius:0;
+      padding:5.5rem 2rem 2rem;
+      transform:translateX(100%);
+      transition:transform .3s ease;
+      z-index:15;
+    }
+    header nav.open{ transform:translateX(0); }
+    header nav a{
+      font-size:0.82rem;
+      padding:0.9rem 0;
+      border-bottom:1px solid rgba(255,255,255,0.1);
+      opacity:1;
+    }
+    header nav a.nav-cta{
+      border-bottom:none;
+      text-align:center;
+      margin-top:0.8rem;
+      padding:0.75rem 0;
+      border-radius:24px;
+    }
+    .nav-backdrop{
+      display:none;
+      position:fixed;
+      inset:0;
+      background:rgba(0,0,0,0.5);
+      z-index:1;
+    }
+    .nav-backdrop.open{ display:block; }
+  }
+
+  /* --- hero: notte urbana --- */
+  .hero{
+    position:relative;
+    margin-top:-4.6rem;
+    padding-top:6.8rem;
+    padding-bottom:6rem;
+    padding-left:5vw;
+    padding-right:5vw;
+    color:var(--testo-chiaro);
+    text-align:center;
+    overflow:hidden;
+    isolation:isolate;
+  }
+  .hero-bg{
+    position:absolute;
+    inset:0;
+    z-index:-2;
+    overflow:hidden;
+  }
+  .hero-bg video{
+    position:absolute;
+    top:50%;
+    left:50%;
+    min-width:100%;
+    min-height:100%;
+    width:auto;
+    height:auto;
+    transform:translate(-50%,-50%) scale(1.02);
+    object-fit:cover;
+    object-position:center 55%;
+    filter:brightness(1.22) saturate(1.05);
+  }
+  .hero-bg-fallback{
+    position:absolute;
+    inset:0;
+    background:url('/assets/hero-terrazza.jpg') center 68%/cover;
+  }
+  @media (prefers-reduced-motion: reduce){
+    .hero-bg video{ display:none; }
+  }
+  @media (prefers-reduced-motion: no-preference){
+    .hero-bg-fallback{ display:none; }
+  }
+  .hero-overlay{
+    position:absolute;
+    inset:0;
+    z-index:-1;
+    background:linear-gradient(180deg, rgba(20,23,28,0.5) 0%, rgba(20,23,28,0.82) 78%, var(--crema) 100%);
+  }
+  @keyframes kenburns{
+    0%   { transform:scale(1) translate(0,0); }
+    100% { transform:scale(1.12) translate(-1%, -1%); }
+  }
+  @media (prefers-reduced-motion: reduce){
+    .hero-bg{ animation:none; }
+  }
+  .hero .eyebrow{
+    font-size:0.75rem;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    opacity:0.75;
+    margin-bottom:1rem;
+  }
+  .hero h1{
+    font-family:'Fraunces', serif;
+    font-weight:500;
+    font-size:clamp(2.6rem, 6.5vw, 4.4rem);
+    line-height:1.03;
+    max-width:780px;
+    margin:0 auto 1.3rem;
+  }
+  .hero h1 .accent{ font-style:normal; color:#FF6628; }
+  .hero p{
+    max-width:480px;
+    margin:0 auto 2.2rem;
+    opacity:0.85;
+    font-size:1.02rem;
+  }
+  .cta{
+    display:inline-block;
+    background:rgba(20,23,28,0.40);
+    backdrop-filter:blur(4px);
+    -webkit-backdrop-filter:blur(4px);
+    color:var(--testo-chiaro);
+    font-weight:500;
+    font-size:0.92rem;
+    padding:0.95rem 2.3rem;
+    border-radius:30px;
+    text-decoration:none;
+  }
+
+  /* --- soglia: frame motif transitioning to warm interior --- */
+  .soglia{
+    padding:4rem 5vw 5rem;
+  }
+  .soglia-frame{
+    max-width:1000px;
+    margin:0 auto;
+    position:relative;
+    border-radius:16px;
+    overflow:hidden;
+    min-height:440px;
+    box-shadow:0 6px 14px rgba(20,15,5,0.22), 0 28px 55px rgba(20,15,5,0.32);
+  }
+  .soglia-slideshow{
+    position:absolute;
+    inset:0;
+    overflow:hidden;
+    background:#1a1712;
+  }
+  .soglia-slideshow img{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:center center;
+    opacity:0;
+    transform:scale(1);
+    transition:opacity 1.4s ease;
+  }
+  .soglia-slideshow img.active{
+    opacity:1;
+    z-index:1;
+  }
+  .soglia-slideshow img.zoom{
+    animation:slideZoom 5.9s ease-out forwards;
+  }
+  @keyframes slideZoom{
+    0%   { transform:scale(1); }
+    100% { transform:scale(1.1); }
+  }
+  @media (prefers-reduced-motion: reduce){
+    .soglia-slideshow img.zoom{ animation:none; }
+  }
+  .soglia-overlay{
+    position:absolute;
+    inset:0;
+    z-index:2;
+    background:rgba(10,8,4,0.34);
+  }
+  .soglia-text{
+    position:absolute;
+    z-index:3;
+    inset:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:2rem;
+  }
+  .soglia-phrases{
+    position:relative;
+    width:100%;
+    height:2.6em;
+  }
+  .phrase{
+    position:absolute;
+    inset:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    opacity:0;
+    transform:scale(1);
+    transition:opacity 1.4s ease;
+    font-family:'Michroma', sans-serif;
+    font-weight:400;
+    font-size:clamp(1.15rem, 3vw, 1.7rem);
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    color:#fff;
+    text-shadow:0 2px 18px rgba(0,0,0,0.35);
+  }
+  .phrase.active{
+    opacity:1;
+    z-index:1;
+  }
+  .phrase.zoom{
+    animation:slideZoom 5.9s ease-out forwards;
+  }
+
+  /* --- two addresses --- */
+  .indirizzi{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:2rem;
+    max-width:1000px;
+    margin:1.8rem auto 0;
+  }
+  .indirizzo{
+    padding:1.8rem 2rem;
+    border-radius:18px;
+    background:var(--crema);
+    box-shadow:
+      inset 0 2px 5px rgba(38,34,27,0.18),
+      inset 0 -1px 1px rgba(255,255,255,0.6);
+  }
+  .indirizzo .eyebrow{
+    font-size:0.7rem;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    color:#8a7f68;
+  }
+  .indirizzo h3{
+    font-family:'Fraunces', serif;
+    font-weight:500;
+    font-size:1.25rem;
+    margin:0.4rem 0 0.5rem;
+  }
+  .indirizzo p{ font-size:0.9rem; color:#4a453a; }
+
+  /* --- le strutture: camere grid --- */
+
+  /* --- roma con noi --- */
+
+  /* --- contatti --- */
+
+  footer{
+    background:var(--notte);
+    color:var(--testo-chiaro);
+    text-align:center;
+    padding:2rem 1.5rem;
+  }
+  footer .footer-top{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-items:center;
+    gap:0.9rem;
+    margin-bottom:0.6rem;
+  }
+  footer .footer-brand{
+    font-size:0.75rem;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    opacity:0.8;
+  }
+  footer .footer-info{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-items:center;
+    gap:0.4rem 1.2rem;
+    font-size:0.8rem;
+    text-transform:none;
+    letter-spacing:normal;
+    opacity:0.85;
+  }
+  footer .footer-info a{ color:var(--testo-chiaro); text-decoration:none; }
+  footer .footer-social{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:0.6rem;
+  }
+  footer .social-icon{
+    width:26px;
+    height:26px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-shrink:0;
+  }
+  footer .social-icon svg{ width:13px; height:13px; }
+  footer .social-icon.whatsapp{ background:#25D366; }
+  footer .social-icon.instagram{ background:linear-gradient(135deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+  footer .social-icon.facebook{ background:#1877F2; }
+  .prezzo-da{ margin-top:.8rem; padding-top:.7rem; border-top:1px solid rgba(0,0,0,.08); font-size:1.05em; }
+  .perche{
+    padding:1rem 5vw 5rem;
+    max-width:1000px;
+    margin:0 auto;
+  }
+  .perche h2.section-title{
+    text-align:center;
+    font-family:'Michroma', sans-serif;
+    font-weight:400;
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+    font-size:1.4rem;
+    margin:0 auto 1.5rem;
+    color:#3a352c;
+  }
+  .perche-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:1.4rem;
+  }
+  .perche-item{
+    background:#fff;
+    border-radius:10px;
+    padding:2.2rem 1.5rem;
+    text-align:center;
+    box-shadow:0 6px 20px rgba(30,25,15,0.07);
+  }
+  .perche-item .icon{
+    width:44px;
+    height:44px;
+    margin:0 auto 1.1rem;
+    color:var(--legno);
+  }
+  .perche-item .icon svg{
+    width:100%;
+    height:100%;
+    stroke:currentColor;
+    fill:none;
+    stroke-width:1.5;
+    stroke-linecap:round;
+    stroke-linejoin:round;
+  }
+  .perche-item p{
+    font-size:0.9rem;
+    color:#4a453a;
+    line-height:1.55;
+  }
+  .perche-item.reveal{
+    opacity:0;
+    transform:scale(0.88);
+    transition:opacity .6s ease, transform .6s cubic-bezier(.34,1.56,.64,1);
+  }
+  .perche-item.reveal.is-visible{
+    opacity:1;
+    transform:scale(1);
+  }
+
+  /* --- reveal on scroll --- */
+  .reveal{
+    opacity:0;
+    transform:translateY(28px);
+    transition:opacity .7s cubic-bezier(.16,.8,.3,1), transform .7s cubic-bezier(.16,.8,.3,1);
+  }
+  .reveal.is-visible{
+    opacity:1;
+    transform:translateY(0);
+  }
+
+  @media (max-width: 640px){
+    .soglia-text{ padding:1.8rem; }
+    .indirizzi{ grid-template-columns:1fr; }
+    .perche-grid{ grid-template-columns:1fr 1fr; }
+  }
+  .dicono-di-noi{
+    max-width:1000px;
+    margin:0 auto;
+    padding:1rem 5vw 4rem;
+    text-align:center;
+  }
+  .dicono-di-noi .eyebrow{
+    font-size:0.72rem;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:#8a7f68;
+    display:block;
+    margin-bottom:1.2rem;
+  }
+  .rating-row{
+    display:flex;
+    justify-content:center;
+    gap:1.2rem;
+    flex-wrap:wrap;
+    margin-bottom:2.2rem;
+  }
+  .rating-badge{
+    display:flex;
+    align-items:center;
+    gap:0.9rem;
+    background:#fff;
+    border-radius:14px;
+    padding:1rem 1.6rem;
+    text-decoration:none;
+    box-shadow:0 6px 20px rgba(30,25,15,0.08);
+  }
+  .brand-logo-img{
+    width:62px;
+    height:62px;
+    object-fit:contain;
+    flex-shrink:0;
+    border-radius:10px;
+  }
+  .brand-logo-img.round{ border-radius:50%; }
+  .rating-badge .rating-num{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-size:2.1rem;
+    color:#003580;
+  }
+  .rating-badge .rating-label{
+    font-size:0.78rem;
+    color:#4a453a;
+    text-align:left;
+    line-height:1.3;
+  }
+  .rating-badge .rating-label small{ color:#8a7f68; }
+  .reviews-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:0.9rem;
+  }
+  .review-card{
+    background:#fff;
+    border-radius:12px;
+    padding:1.15rem 1.2rem;
+    text-align:left;
+    box-shadow:0 5px 16px rgba(30,25,15,0.07);
+  }
+  .review-card .stars{
+    color:#FF6628;
+    font-size:0.78rem;
+    letter-spacing:0.1em;
+    display:block;
+    margin-bottom:0.5rem;
+  }
+  .review-card p{
+    font-size:0.82rem;
+    color:#4a453a;
+    line-height:1.45;
+    margin-bottom:0.6rem;
+    font-style:italic;
+  }
+  .review-card .author{
+    font-size:0.75rem;
+    color:#8a7f68;
+    font-weight:500;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:0.4rem;
+  }
+  .review-card .source-icon{
+    width:20px;
+    height:20px;
+    object-fit:contain;
+    border-radius:5px;
+    flex-shrink:0;
+  }
+  @media (max-width: 780px){
+    .reviews-grid{ grid-template-columns:1fr 1fr; }
+  }
+  @media (max-width: 520px){
+    .reviews-grid{ grid-template-columns:1fr; }
+  }
+</style>
+<link rel="stylesheet" href="/assets/chat-widget.css">
+<link rel="stylesheet" href="/assets/reveal.css">
+  <link rel="stylesheet" href="/assets/i18n.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BedAndBreakfast",
+      "name": "InternoUno",
+      "image": "https://interno1.it/assets/hero-terrazza.jpg",
+      "url": "https://interno1.it/campaldino/",
+      "telephone": "+39 392 299 9914",
+      "email": "info@interno1.it",
+      "priceRange": "€€",
+      "description": "Camere con bagno privato, angolo cottura e aria condizionata a Roma, vicino a Piazza Bologna e alla Sapienza. Self check-in H24, animali ammessi gratuitamente, colazione non inclusa.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Via Campaldino 6",
+        "addressLocality": "Roma",
+        "postalCode": "00162",
+        "addressCountry": "IT"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 41.9085842,
+        "longitude": 12.5216869
+      },
+      "priceRange": "da 70 € a notte",
+      "checkinTime": "13:00",
+      "checkoutTime": "10:00",
+      "petsAllowed": true,
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Wi-Fi gratuito",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Aria condizionata",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Angolo cottura",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Bagno privato",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Self check-in H24",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Animali ammessi gratuitamente",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Colazione inclusa",
+          "value": false
+        }
+      ],
+      "sameAs": [
+        "https://www.booking.com/hotel/it/internouno.it.html",
+        "https://www.expedia.it/en/Rome-Hotels-InternoUno.h96032829.Hotel-Information",
+        "https://www.hotels.com/ho3074050528/internouno-rome-italy"
+      ]
+    },
+    {
+      "@type": "BedAndBreakfast",
+      "name": "InternoUno Deluxe",
+      "image": "https://interno1.it/assets/hero-terrazza.jpg",
+      "url": "https://interno1.it/lorenzo/",
+      "telephone": "+39 392 299 9914",
+      "email": "info@interno1.it",
+      "priceRange": "€€",
+      "description": "Camere con terrazza privata, vasca idromassaggio, angolo cottura e aria condizionata a Roma, vicino a Stazione Tiburtina. Self check-in H24, animali ammessi gratuitamente, colazione non inclusa.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Via Lorenzo il Magnifico 158",
+        "addressLocality": "Roma",
+        "postalCode": "00162",
+        "addressCountry": "IT"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 41.9108676,
+        "longitude": 12.5285824
+      },
+      "priceRange": "da 70 € a notte",
+      "checkinTime": "13:00",
+      "checkoutTime": "10:00",
+      "petsAllowed": true,
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Wi-Fi gratuito",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Aria condizionata",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Angolo cottura",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Bagno privato",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Terrazza privata",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Vasca idromassaggio",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Self check-in H24",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Animali ammessi gratuitamente",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Colazione inclusa",
+          "value": false
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-820SJBZQF0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-820SJBZQF0');
+</script>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><!--hreflang-->
+<link rel="alternate" hreflang="it" href="https://interno1.it/">
+<link rel="alternate" hreflang="en" href="https://interno1.it/en/">
+<link rel="alternate" hreflang="es" href="https://interno1.it/es/">
+<link rel="alternate" hreflang="fr" href="https://interno1.it/fr/">
+<link rel="alternate" hreflang="de" href="https://interno1.it/de/">
+<link rel="alternate" hreflang="pt" href="https://interno1.it/pt/">
+<link rel="alternate" hreflang="zh" href="https://interno1.it/zh/">
+<link rel="alternate" hreflang="x-default" href="https://interno1.it/">
+<!--/hreflang-->
+</head>
+<body>
+
+<header>
+  <div class="logo" onclick="location.href='/fr/'" style="cursor:pointer;">
+    <img src="data:image/png;base64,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" alt="InternoUno" style="width:27px;height:27px;object-fit:contain;display:block;">
+    <span class="wordmark">INTERNO<span class="accent">UNO</span></span>
+  </div>
+  <nav>
+    <a href="/fr/" class="on" data-i18n="nav_home">Accueil</a>
+    <a href="/fr/camere/" data-i18n="nav_camere">Chambres</a>
+    <a href="/fr/dove-siamo/" data-i18n="nav_dove">Accès</a>
+    <a href="/fr/info/" data-i18n="nav_info">Infos</a>
+    <a href="/roma/" data-i18n="nav_roma">Rome</a>
+    <a href="/fr/contatto/" data-i18n="nav_contatti">Contact</a>
+      <a href="/fr/prenota/" class="nav-cta" data-i18n="nav_prenota" onclick="if(window.gtag){gtag('event','click_prenota',{event_category:'engagement'});}">Réserver</a>
+  </nav>
+  <div id="iu-lang-switch"></div>
+  <button class="menu-toggle" id="menuToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+</header>
+<div class="nav-backdrop" id="navBackdrop"></div>
+
+<section class="hero">
+  <div class="hero-bg">
+    <video autoplay muted loop playsinline preload="auto" id="heroVideo">
+      <source src="/assets/hero-tenda-loop.mp4" type="video/mp4">
+    </video>
+    <div class="hero-bg-fallback"></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="eyebrow" data-i18n="hm_hero_eyebrow">Entre Piazza Bologna et la gare de Tiburtina — depuis 2007</div>
+  <h1>Interno<span class="accent">Uno</span>,<br><span data-i18n="hm_hero_l2">où Rome devient une maison.</span></h1>
+  <p data-i18n="hm_hero_sub">Deux adresses, chacune à deux pas d'une station de métro B, où la porte se ferme et la ville reste dehors.</p>
+  <a class="cta" href="/fr/prenota/" data-i18n="hm_hero_cta" onclick="if(window.gtag){gtag('event','click_prenota',{event_category:'engagement'});}">Réservez votre séjour</a>
+</section>
+
+<section class="soglia">
+  <div class="soglia-frame reveal">
+    <div class="soglia-slideshow">
+      <img src="/assets/slideshow-IMG_6381.jpg" alt="Angolo cottura InternoUno" style="animation-delay:0s;">
+      <img src="/assets/slideshow-IMG_1472.jpg" alt="Ingresso InternoUno di notte" style="animation-delay:0s; object-position:center 12%;">
+      <img src="/assets/slideshow-IMG_6435.jpg" alt="Camera con vista giardino" style="animation-delay:0s;">
+      <img src="/assets/slideshow-IMG_0038.jpg" alt="Camera con specchio" style="animation-delay:0s;">
+      <img src="/assets/slideshow-IMG_0206.jpg" alt="Tavolino in terrazza" style="animation-delay:0s;">
+      <img src="/assets/slideshow-IMG_9998.jpg" alt="Camera con pianta" style="animation-delay:0s;">
+      <img src="/assets/slideshow-IMG_0205.jpg" alt="Accoglienza InternoUno" style="animation-delay:0s;">
+      <img src="/assets/slideshow-IMG_0188.jpg" alt="Bagno con idromassaggio" style="animation-delay:0s;">
+      <img src="/assets/slideshow-IMG_0185.jpg" alt="Vista terrazza dalla camera" style="animation-delay:0s;">
+    </div>
+    <div class="soglia-overlay"></div>
+    <div class="soglia-text">
+      <div class="soglia-phrases">
+        <span class="phrase" data-i18n="hm_sf_angolo">Kitchenette</span>
+        <span class="phrase" data-i18n="hm_sf_checkin">Self check-in 24h</span>
+        <span class="phrase" data-i18n="hm_sf_netflix">TV avec Netflix</span>
+        <span class="phrase" data-i18n="hm_sf_legno">Rénovées avec du bois naturel</span>
+        <span class="phrase" data-i18n="hm_sf_tavolo">Table extérieure</span>
+        <span class="phrase" data-i18n="hm_sf_ac">Climatisation</span>
+        <span class="phrase" data-i18n="hm_sf_comfort">Confort</span>
+        <span class="phrase" data-i18n="hm_sf_idro">Baignoire balnéo</span>
+        <span class="phrase" data-i18n="hm_sf_terrazza">Terrasse</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="indirizzi">
+    <div class="indirizzo">
+      <span class="eyebrow" data-i18n="hm_sede1_name">InternoUno</span>
+      <h3>Via Campaldino 6</h3>
+      <p><span data-i18n="hm_sede1_desc">À 30 mètres de Piazzale delle Provincie, 700m du métro B Piazza Bologna. Chambres avec salle de bain privée, kitchenette, climatisation, TV 43" avec Netflix. Petit-déjeuner non inclus, café à 50 m.</span></p>
+      <p class="prezzo-da"><strong data-i18n="hm_sede1_prezzo">À partir de 70 € la nuit</strong></p>
+    </div>
+    <div class="indirizzo">
+      <span class="eyebrow" data-i18n="hm_sede2_name">InternoUno Deluxe</span>
+      <h3>Via Lorenzo il Magnifico 158</h3>
+      <p><span data-i18n="hm_sede2_desc">Juste à la sortie du métro B Tiburtina. Chambres avec terrasse privée, salle de bain privée avec baignoire balnéo, kitchenette et climatisation. Petit-déjeuner non inclus, café à 50 m.</span></p>
+      <p class="prezzo-da"><strong data-i18n="hm_sede2_prezzo">À partir de 70 € la nuit</strong></p>
+    </div>
+  </div>
+</section>
+
+<section class="perche">
+  <h2 class="section-title" data-i18n="hm_perche_title">6 raisons de nous choisir</h2>
+
+  <div class="perche-grid">
+    <div class="perche-item reveal">
+      <div class="icon">
+        <svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/><path d="M9 6h6"/></svg>
+      </div>
+      <p data-i18n="hm_perche6">InternoUno Experience : l'application de votre séjour, avec des itinéraires de Rome sur mesure.</p>
+    </div>
+    <div class="perche-item reveal">
+      <div class="icon">
+        <svg viewBox="0 0 24 24"><path d="M9 4L4 6v14l5-2 6 2 5-2V4l-5 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>
+      </div>
+      <p data-i18n="hm_perche5">Visites à pied de Rome avec audioguide GPS gratuit, disponible en 7 langues.</p>
+    </div>
+    <div class="perche-item reveal">
+      <div class="icon">
+        <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/><path d="M9 8.5l2 2 4-4"/></svg>
+      </div>
+      <p data-i18n="hm_perche1">Chaque chambre dispose d'une smart TV avec Netflix inclus et de la climatisation ; dans la résidence Deluxe, aussi une baignoire balnéo.</p>
+    </div>
+    <div class="perche-item reveal">
+      <div class="icon">
+        <svg viewBox="0 0 24 24"><circle cx="10" cy="14" r="6.5"/><path d="M16.3 14H21"/><path d="M7.5 11.5v5M12.5 11.5v5"/></svg>
+      </div>
+      <p data-i18n="hm_perche2">Kitchenette complète dans chaque chambre, avec tout le nécessaire pour le thé et le café.</p>
+    </div>
+    <div class="perche-item reveal">
+      <div class="icon">
+        <svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg>
+      </div>
+      <p data-i18n="hm_perche3">À quelques pas de la gare de Tiburtina — en métro, vous atteignez chaque quartier de Rome en quelques minutes.</p>
+    </div>
+    <div class="perche-item reveal">
+      <div class="icon">
+        <svg viewBox="0 0 24 24"><path d="M20.5 12.3 12.7 20a2 2 0 0 1-2.8 0L4 14.1a2 2 0 0 1 0-2.8l7.8-7.8a2 2 0 0 1 1.4-.6H19a1.5 1.5 0 0 1 1.5 1.5v6.5a2 2 0 0 1-.6 1.4z"/><circle cx="15.5" cy="8.5" r="1.3"/></svg>
+      </div>
+      <p data-i18n="hm_perche4">Réservez en direct sur le site : sans commission et jusqu'à 30 % moins cher que les tarifs standard de Booking.</p>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="dicono-di-noi reveal">
+  <span class="eyebrow" data-i18n="hm_rev_title">Ce qu'on dit de nous</span>
+  <div class="rating-row">
+    <a class="rating-badge" href="https://www.booking.com/searchresults.it.html?ss=InternoUno+Roma" target="_blank" rel="noopener">
+      <img class="brand-logo-img" src="/assets/logo-booking.png" alt="Booking.com">
+      <span class="rating-num">8,6</span>
+      <span class="rating-label" data-i18n="hm_rev_fav">Fabuleux</span>
+    </a>
+    <a class="rating-badge" href="https://www.google.com/search?q=internouno+roma" target="_blank" rel="noopener">
+      <img class="brand-logo-img round" src="/assets/logo-google.png" alt="Google">
+      <span class="rating-num">4,2</span>
+      <span class="rating-label" data-i18n="hm_rev_verygood">Très bien</span>
+    </a>
+  </div>
+  <div class="reviews-grid">
+    <div class="review-card">
+      <span class="stars">★★★★★</span>
+      <p>"Perfetta è stata la struttura. Facile da raggiungere, pulita, confidenziale e ben organizzata."</p>
+      <span class="author">Lorenzo · 🇮🇹 <img class="source-icon" src="/assets/logo-booking-mini.png" alt="Booking.com"></span>
+    </div>
+    <div class="review-card">
+      <span class="stars">★★★★★</span>
+      <p>"Stanza pulita e con molti confort. Posizione ottima con treni, autobus e metro vicinissimi."</p>
+      <span class="author">Ilenia · 🇮🇹 <img class="source-icon" src="/assets/logo-booking-mini.png" alt="Booking.com"></span>
+    </div>
+    <div class="review-card">
+      <span class="stars">★★★★★</span>
+      <p>"Struttura pulita e accogliente di fronte la stazione Tiburtina. Consigliato!"</p>
+      <span class="author">Wanda · 🇮🇹 <img class="source-icon" src="/assets/logo-booking-mini.png" alt="Booking.com"></span>
+    </div>
+    <div class="review-card">
+      <span class="stars">★★★★★</span>
+      <p>"The location is amazing, right next to the Tiburtina metro station, so commuting was incredibly easy."</p>
+      <span class="author">Dior · 🇬🇧 <img class="source-icon" src="/assets/logo-booking-mini.png" alt="Booking.com"></span>
+    </div>
+    <div class="review-card">
+      <span class="stars">★★★★★</span>
+      <p>"Localização, limpeza... hotel incrivelmente acolhedor, superou minhas expectativas."</p>
+      <span class="author">Nisia · 🇵🇹 <img class="source-icon" src="/assets/logo-booking-mini.png" alt="Booking.com"></span>
+    </div>    <div class="review-card">
+      <span class="stars">★★★★★</span>
+      <p>"Viaggio per lavoro. Esperienza ottima. La camera graziosa e soprattutto pulita, come il bagno, è curata in ogni dettaglio, per farti sentire a casa."</p>
+      <span class="author">Rosita Accorinti · 🇮🇹 <img class="source-icon" src="/assets/logo-google-mini.png" alt="Google"></span>
+    </div>
+    <div class="review-card">
+      <span class="stars">★★★★★</span>
+      <p>"Esperienza molto positiva, posizione comoda, la struttura è pulita e confortevole, personale gentile, penso di ritornare."</p>
+      <span class="author">Anna D'Angelo · 🇮🇹 <img class="source-icon" src="/assets/logo-google-mini.png" alt="Google"></span>
+    </div>
+    <div class="review-card">
+      <span class="stars">★★★★★</span>
+      <p>"Personale molto cordiale ed accogliente, camere super fornite e confortevoli. Ci siamo trovati benissimo."</p>
+      <span class="author">Chiara Dapreda · 🇮🇹 <img class="source-icon" src="/assets/logo-google-mini.png" alt="Google"></span>
+    </div>
+    <div class="review-card">
+      <span class="stars">★★★★★</span>
+      <p>"Ci siamo trovati davvero molto bene. Grande disponibilità di orario per il check-in e check-out in base al nostro orario di arrivo e partenza."</p>
+      <span class="author">Mascia Renzi · 🇮🇹 <img class="source-icon" src="/assets/logo-google-mini.png" alt="Google"></span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-top">
+    <span class="footer-brand"><span data-i18n="foot_tagline">InternoUno — À Rome depuis 2007</span></span>
+    <div class="footer-social">
+      <a class="social-icon whatsapp" href="https://wa.me/393922999914" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="#fff" stroke="none"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2m0 18.13h-.01c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.25-4.37c0-4.52 3.68-8.2 8.21-8.2 2.19 0 4.25.86 5.8 2.4a8.15 8.15 0 0 1 2.4 5.8c0 4.53-3.68 8.21-8.21 8.21m4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.96-.14.17-.29.19-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.13-.56-1.36-.77-1.86-.2-.49-.41-.42-.56-.43h-.48c-.16 0-.42.06-.65.31-.22.24-.85.84-.85 2.04s.87 2.37 1 2.53c.12.17 1.7 2.6 4.12 3.65.58.25 1.03.4 1.38.51.58.19 1.11.16 1.53.1.47-.07 1.46-.6 1.66-1.18.21-.58.21-1.07.14-1.18-.06-.11-.23-.17-.48-.29"/></svg>
+      </a>
+      <a class="social-icon instagram" href="https://www.instagram.com/internounoguesthouse/" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6" fill="#fff" stroke="none"/></svg>
+      </a>
+      <a class="social-icon facebook" href="https://www.facebook.com/internounobb" target="_blank" rel="noopener" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" fill="#fff" stroke="none"><path d="M14 22v-8h2.7l.4-3.1H14V9c0-.9.25-1.5 1.53-1.5H17V4.7C16.71 4.66 15.71 4.57 14.55 4.57c-2.42 0-4.08 1.48-4.08 4.19V11H7.75v3.1h2.72V22h3.53z"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="footer-info">
+    <span><span data-i18n="foot_addr">Via Campaldino 6 · Via Lorenzo il Magnifico 158, 00162 Rome</span></span>
+    <a href="tel:+393922999914">+39 392 299 9914</a>
+    <a href="mailto:info@interno1.it">info@interno1.it</a>
+  </div>
+  <div class="footer-info" style="margin-top:0.5rem; opacity:0.6; font-size:0.68rem;">
+    <a href="/privacy-policy/">Privacy Policy</a>
+    <a href="/cookies-information/">Cookie Policy</a>
+    <a href="/legal-information/">Informazioni legali</a>
+    <span>&middot;</span>
+    <span>CIN IT058091B4JUJ6RTT3 / IT058091B4384CNHJ7</span>
+    <span>&middot;</span>
+    <span>P.IVA 09336091005</span>
+  </div>
+</footer>
+
+
+<script>
+  // Rotazione con dissolvenza + zoom, riutilizzata per foto e frasi
+  function startRotation(selector, intervalMs){
+    var container = document.querySelector(selector);
+    if (!container) return;
+    var items = Array.prototype.slice.call(container.children);
+    if (!items.length) return;
+
+    var order = items.map(function(_, idx){ return idx; });
+    for (var s = order.length - 1; s > 0; s--){
+      var j = Math.floor(Math.random() * (s + 1));
+      var tmp = order[s]; order[s] = order[j]; order[j] = tmp;
+    }
+
+    function startZoom(el){
+      el.classList.remove('zoom');
+      void el.offsetWidth; // forza il reflow, cosi' l'animazione riparte pulita da scale(1)
+      el.classList.add('zoom');
+    }
+
+    var pos = 0;
+    startZoom(items[order[0]]);
+    items[order[0]].classList.add('active');
+
+    setInterval(function(){
+      var current = items[order[pos]];
+      pos = (pos + 1) % order.length;
+      var next = items[order[pos]];
+      current.classList.remove('active');
+      next.classList.add('active');
+      startZoom(next);
+    }, intervalMs);
+  }
+
+  // Rotazione sincronizzata: foto e frase corrispondente avanzano insieme, stesso indice, stesso ritmo
+  (function(){
+    var photos = document.querySelectorAll('.soglia-slideshow > *');
+    var phrases = document.querySelectorAll('.soglia-phrases > *');
+    if (!photos.length || !phrases.length) return;
+
+    function startZoom(el){
+      el.classList.remove('zoom');
+      void el.offsetWidth; // forza il reflow, cosi' l'animazione riparte pulita da scale(1)
+      el.classList.add('zoom');
+    }
+
+    var count = Math.min(photos.length, phrases.length);
+    var i = 0;
+    startZoom(photos[0]); photos[0].classList.add('active');
+    startZoom(phrases[0]); phrases[0].classList.add('active');
+
+    setInterval(function(){
+      var prev = i;
+      i = (i + 1) % count;
+      photos[prev].classList.remove('active');
+      phrases[prev].classList.remove('active');
+      photos[i].classList.add('active');
+      phrases[i].classList.add('active');
+      startZoom(photos[i]);
+      startZoom(phrases[i]);
+    }, 4000);
+  })();
+
+  // Stagger: assegna un piccolo ritardo crescente agli elementi che condividono lo stesso genitore
+  document.querySelectorAll('.perche-grid, .camere-grid').forEach(function(group){
+    group.querySelectorAll('.reveal').forEach(function(el, i){
+      el.style.transitionDelay = (i * 90) + 'ms';
+    });
+  });
+
+  var observer = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if (entry.isIntersecting){
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+
+  document.querySelectorAll('.reveal').forEach(function(el){
+    observer.observe(el);
+  });
+  // Modal di prenotazione con iframe
+  
+  // Il video hero a volte viene messo in pausa dal sistema (risparmio energetico) — lo si fa ripartire automaticamente
+  (function(){
+    var v = document.getElementById('heroVideo');
+    if (!v) return;
+    function tryPlay(){
+      var p = v.play();
+      if (p && p.catch) p.catch(function(){ /* riprova al prossimo evento utile */ });
+    }
+    v.addEventListener('pause', function(){
+      if (!document.hidden) tryPlay();
+    });
+    document.addEventListener('visibilitychange', function(){
+      if (!document.hidden) tryPlay();
+    });
+    // ritenta periodicamente, costa pochissimo se il video sta già girando
+    setInterval(function(){
+      if (v.paused && !document.hidden) tryPlay();
+    }, 4000);
+  })();
+</script>
+
+<script>
+  (function(){
+    var btn = document.getElementById('menuToggle');
+    var nav = document.querySelector('header nav');
+    var backdrop = document.getElementById('navBackdrop');
+    if (!btn || !nav) return;
+    function toggle(){
+      btn.classList.toggle('open');
+      nav.classList.toggle('open');
+      if (backdrop) backdrop.classList.toggle('open');
+    }
+    btn.addEventListener('click', toggle);
+    if (backdrop) backdrop.addEventListener('click', toggle);
+    nav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        btn.classList.remove('open');
+        nav.classList.remove('open');
+        if (backdrop) backdrop.classList.remove('open');
+      });
+    });
+  })();
+</script>
+<script src="/assets/chat-widget.js"></script>
+
+<script src="/assets/reveal.js"></script>
+  <script>window.IU_FORCE_LANG="fr";</script>
+  <script src="/assets/translations.js"></script>
+  <script src="/assets/i18n.js"></script>
+</body>
+</html>

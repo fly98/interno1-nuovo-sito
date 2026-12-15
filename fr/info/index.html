@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Infos — InternoUno</title>
+<link rel="canonical" href="https://interno1.it/fr/info/">
+<meta name="description" content="Informations utiles pour votre séjour à InternoUno Rome : règlement, services disponibles et conseils de restaurants à proximité.">
+<meta property="og:title" content="Infos — InternoUno">
+<meta property="og:description" content="Informations utiles pour votre séjour à InternoUno Rome : règlement, services disponibles et conseils de restaurants à proximité.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://interno1.it/fr/info/">
+<meta property="og:image" content="https://interno1.it/assets/slideshow-IMG_6381.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Infos — InternoUno">
+<meta name="twitter:description" content="Informations utiles pour votre séjour à InternoUno Rome : règlement, services disponibles et conseils de restaurants à proximité.">
+<meta name="twitter:image" content="https://interno1.it/assets/slideshow-IMG_6381.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500&family=Michroma&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --notte:#14171C;
+    --notte-2:#1D2128;
+    --crema:#EFE7D6;
+    --legno:#B08355;
+    --testo-chiaro:#EDEAE2;
+    --testo-scuro:#26221B;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    font-family:'Inter', sans-serif;
+    background:var(--crema);
+    color:var(--testo-scuro);
+  }
+
+  header{
+    background:var(--notte);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:1.2rem 5vw;
+    position:sticky;
+    top:0;
+    z-index:10;
+  }
+  header .logo{
+    display:flex;
+    align-items:center;
+    gap:0.6rem;
+  }
+  header .logo img{
+    width:27px;
+    height:27px;
+    object-fit:contain;
+    display:block;
+  }
+  header .logo .wordmark{
+    font-family:'Michroma', sans-serif;
+    font-weight:400;
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+    font-size:1.05rem;
+    color:#fff;
+  }
+  header .logo .wordmark .accent{ color:#FF6628; }
+  header nav{ display:flex; align-items:center; gap:1.3rem; }
+  header nav a{
+    color:var(--testo-chiaro);
+    text-decoration:none;
+    opacity:0.85;
+    font-family:'Michroma', sans-serif;
+    font-size:0.68rem;
+    text-transform:uppercase;
+    letter-spacing:0.05em;
+  }
+  .menu-toggle{
+    display:none;
+    background:none;
+    border:none;
+    width:32px;
+    height:24px;
+    position:relative;
+    cursor:pointer;
+    padding:0;
+    z-index:20;
+  }
+  .menu-toggle span{
+    position:absolute;
+    left:0;
+    right:0;
+    height:2px;
+    background:#fff;
+    transition:transform .25s ease, opacity .25s ease;
+  }
+  .menu-toggle span:nth-child(1){ top:2px; }
+  .menu-toggle span:nth-child(2){ top:11px; }
+  .menu-toggle span:nth-child(3){ top:20px; }
+  .menu-toggle.open span:nth-child(1){ transform:translateY(9px) rotate(45deg); }
+  .menu-toggle.open span:nth-child(2){ opacity:0; }
+  .menu-toggle.open span:nth-child(3){ transform:translateY(-9px) rotate(-45deg); }
+
+  @media (max-width: 720px){
+    .menu-toggle{ display:block; }
+    header nav{
+      display:flex;
+      flex-direction:column;
+      gap:0;
+      position:fixed;
+      top:0; right:0;
+      width:min(78vw, 300px);
+      height:100vh;
+      max-height:100vh;
+      overflow-y:auto;
+      background:var(--notte);
+      padding:5.5rem 2rem 2rem;
+      transform:translateX(100%);
+      transition:transform .3s ease;
+      z-index:15;
+    }
+    header nav.open{ transform:translateX(0); }
+    header nav a{
+      font-size:0.82rem;
+      padding:0.9rem 0;
+      border-bottom:1px solid rgba(255,255,255,0.1);
+      opacity:1;
+    }
+    header nav a.nav-cta{
+      border-bottom:none;
+      text-align:center;
+      margin-top:0.8rem;
+      padding:0.75rem 0;
+      border-radius:24px;
+    }
+    .nav-backdrop{
+      display:none;
+      position:fixed;
+      inset:0;
+      background:rgba(0,0,0,0.5);
+      z-index:1;
+    }
+    .nav-backdrop.open{ display:block; }
+  }
+  header nav a.on{ opacity:1; color:#FF6628; }
+  header nav a.nav-cta{
+    display:inline-flex;
+    align-items:center;
+    background:#FF6628;
+    color:#fff;
+    opacity:1;
+    padding:0.4rem 0.95rem;
+    border-radius:18px;
+    line-height:1;
+  }
+  header nav a.nav-cta.on{ color:#fff; background:#e2571f; }
+
+  .page-hero{
+    background:var(--notte);
+    color:var(--testo-chiaro);
+    text-align:center;
+    padding:2rem 5vw 3rem;
+  }
+  .page-hero .eyebrow{
+    font-size:0.72rem;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    opacity:0.7;
+    margin-bottom:0.8rem;
+  }
+  .page-hero h1{
+    font-family:'Fraunces', serif;
+    font-weight:500;
+    font-size:clamp(2rem, 5vw, 2.8rem);
+  }
+  .page-hero p{
+    max-width:520px;
+    margin:0.9rem auto 0;
+    opacity:0.82;
+    font-size:0.98rem;
+  }
+
+  main{
+    max-width:1100px;
+    margin:0 auto;
+    padding:3.5rem 5vw 4rem;
+  }
+
+  footer{
+    background:var(--notte);
+    color:var(--testo-chiaro);
+    text-align:center;
+    padding:2rem 1.5rem;
+  }
+  footer .footer-top{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-items:center;
+    gap:0.9rem;
+    margin-bottom:0.6rem;
+  }
+  footer .footer-brand{
+    font-size:0.75rem;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    opacity:0.8;
+  }
+  footer .footer-info{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-items:center;
+    gap:0.4rem 1.2rem;
+    font-size:0.8rem;
+    text-transform:none;
+    letter-spacing:normal;
+    opacity:0.85;
+  }
+  footer .footer-info a{ color:var(--testo-chiaro); text-decoration:none; }
+  footer .footer-social{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:0.6rem;
+  }
+  footer .social-icon{
+    width:26px;
+    height:26px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-shrink:0;
+  }
+  footer .social-icon svg{ width:13px; height:13px; }
+  footer .social-icon.whatsapp{ background:#25D366; }
+  footer .social-icon.instagram{ background:linear-gradient(135deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+  footer .social-icon.facebook{ background:#1877F2; }
+  .roma-tabs{
+    display:flex;
+    gap:0.6rem;
+    justify-content:center;
+    margin-bottom:2rem;
+  }
+  .roma-tab{
+    background:#fff;
+    border:none;
+    border-radius:100px;
+    padding:0.6rem 1.4rem;
+    font-family:'Michroma', sans-serif;
+    font-size:0.68rem;
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+    color:#8a7f68;
+    cursor:pointer;
+    box-shadow:0 3px 10px rgba(30,25,15,0.06);
+  }
+  .roma-tab.on{ background:#FF6628; color:#fff; }
+  .info-panel{ display:none; }
+  .info-panel.on{ display:block; }
+  .info-acc{
+    background:#fff;
+    border-radius:12px;
+    margin-bottom:0.7rem;
+    box-shadow:0 4px 14px rgba(30,25,15,0.06);
+    overflow:hidden;
+  }
+  .info-acc summary{
+    padding:1rem 1.3rem;
+    cursor:pointer;
+    font-weight:500;
+    font-size:0.92rem;
+    display:flex;
+    align-items:center;
+    gap:0.7rem;
+    list-style:none;
+  }
+  .info-acc summary::-webkit-details-marker{ display:none; }
+  .info-acc .body{
+    padding:0 1.3rem 1.1rem;
+    font-size:0.87rem;
+    color:#4a453a;
+    line-height:1.6;
+  }
+  .info-acc .body p{ margin-bottom:0.6rem; }
+  .info-acc .body b{ color:#3a352c; }
+  .info-pill-row{ display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:0.5rem; }
+  .info-pill{
+    background:var(--crema);
+    border-radius:100px;
+    padding:0.3rem 0.7rem;
+    font-size:0.78rem;
+    color:#4a4033;
+  }
+  .numeri-grid, .servizi-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:0.6rem;
+  }
+  .numero-item, .servizio-item{
+    background:#fff;
+    border-radius:10px;
+    padding:0.8rem 1rem;
+    font-size:0.85rem;
+    box-shadow:0 3px 10px rgba(30,25,15,0.05);
+  }
+  @media (max-width: 560px){
+    .numeri-grid, .servizi-grid{ grid-template-columns:1fr; }
+  }
+  .info-subnav{
+    display:flex;
+    flex-wrap:wrap;
+    gap:0.5rem;
+    justify-content:center;
+    margin-bottom:1.6rem;
+  }
+  .sub-tab{
+    background:#fff;
+    border:1px solid rgba(0,0,0,0.08);
+    border-radius:100px;
+    padding:0.45rem 1rem;
+    font-size:0.78rem;
+    color:#6b6357;
+    cursor:pointer;
+  }
+  .sub-tab.on{ background:var(--legno); color:#fff; border-color:var(--legno); }
+  .sub-panel{ display:none; }
+  .sub-panel.on{ display:block; }
+  .serv-grid, .rist-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:0.7rem;
+  }
+  .serv-card, .rist-card{
+    background:#fff;
+    border-radius:10px;
+    padding:0.9rem 1.1rem;
+    box-shadow:0 3px 10px rgba(30,25,15,0.05);
+  }
+  .serv-nome{ font-weight:600; color:#3a352c; font-size:0.88rem; margin-bottom:0.2rem; }
+  .serv-dettaglio{ font-size:0.78rem; color:#8a7f68; margin-bottom:0.5rem; }
+  .rist-top{ display:flex; justify-content:space-between; align-items:baseline; gap:0.5rem; }
+  .rist-nome{ font-weight:600; color:#3a352c; font-size:0.9rem; }
+  .rist-nome a{ color:#3a352c; text-decoration:underline; text-decoration-color:#d8cfba; }
+  .rist-rating{ font-size:0.76rem; color:#8a7f68; white-space:nowrap; }
+  .rist-dettaglio{ font-size:0.76rem; color:#8a7f68; margin:0.2rem 0 0.4rem; }
+  .rist-descr{ font-size:0.83rem; color:#4a453a; line-height:1.5; margin-bottom:0.55rem; }
+  .rist-group-title{
+    font-family:'Fraunces', serif;
+    font-weight:500;
+    font-size:1rem;
+    margin-bottom:0.8rem;
+  }
+  .nav-link{
+    display:inline-block;
+    font-size:0.75rem;
+    color:#fff;
+    background:var(--legno);
+    padding:0.3rem 0.7rem;
+    border-radius:100px;
+    text-decoration:none;
+  }
+  @media (max-width: 560px){
+    .serv-grid, .rist-grid{ grid-template-columns:1fr; }
+  }
+</style>
+<link rel="stylesheet" href="/assets/chat-widget.css">
+<link rel="stylesheet" href="/assets/reveal.css">
+  <link rel="stylesheet" href="/assets/i18n.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-820SJBZQF0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-820SJBZQF0');
+</script>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><!--hreflang-->
+<link rel="alternate" hreflang="it" href="https://interno1.it/info/">
+<link rel="alternate" hreflang="en" href="https://interno1.it/en/info/">
+<link rel="alternate" hreflang="es" href="https://interno1.it/es/info/">
+<link rel="alternate" hreflang="fr" href="https://interno1.it/fr/info/">
+<link rel="alternate" hreflang="de" href="https://interno1.it/de/info/">
+<link rel="alternate" hreflang="pt" href="https://interno1.it/pt/info/">
+<link rel="alternate" hreflang="zh" href="https://interno1.it/zh/info/">
+<link rel="alternate" hreflang="x-default" href="https://interno1.it/info/">
+<!--/hreflang-->
+</head>
+<body>
+
+<header>
+  <div class="logo" onclick="location.href='/fr/'" style="cursor:pointer;">
+    <img src="/assets/logo-icon.png" alt="InternoUno" onerror="this.style.display='none'">
+    <span class="wordmark">INTERNO<span class="accent">UNO</span></span>
+  </div>
+  <nav>
+    <a href="/fr/" data-i18n="nav_home">Accueil</a>
+    <a href="/fr/camere/" data-i18n="nav_camere">Chambres</a>
+    <a href="/fr/dove-siamo/" data-i18n="nav_dove">Accès</a>
+    <a href="/fr/info/" class="on" data-i18n="nav_info">Infos</a>
+    <a href="/roma/" data-i18n="nav_roma">Rome</a>
+    <a href="/fr/contatto/" data-i18n="nav_contatti">Contact</a>
+      <a href="/fr/prenota/" class="nav-cta" data-i18n="nav_prenota" onclick="if(window.gtag){gtag('event','click_prenota',{event_category:'engagement'});}">Réserver</a>
+  </nav>
+  <div id="iu-lang-switch"></div>
+  <button class="menu-toggle" id="menuToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+</header>
+<div class="nav-backdrop" id="navBackdrop"></div>
+
+
+<section class="page-hero">
+  <div class="eyebrow" data-i18n="inf_hero_eyebrow">Tout ce qu'il faut savoir</div>
+  <h1 data-i18n="inf_hero_title">Infos</h1>
+  <p data-i18n="inf_hero_sub">Les informations utiles pour votre séjour.</p>
+</section>
+
+<main style="max-width:900px; margin:0 auto; padding:3rem 5vw;">
+
+  <div class="roma-tabs">
+    <button class="roma-tab on" data-target="campaldino">InternoUno</button>
+    <button class="roma-tab" data-target="lorenzo">InternoUno Deluxe</button>
+  </div>
+
+  <div class="info-panel on" id="panel-campaldino">
+    <div class="info-subnav">
+      <button class="sub-tab on" data-sub="campaldino-regole" data-i18n="inf_tab_regole">Règles</button>
+      <button class="sub-tab" data-sub="campaldino-numeri" data-i18n="inf_tab_numeri">Numéros utiles</button>
+      <button class="sub-tab" data-sub="campaldino-servizi" data-i18n="inf_tab_servizi">Services</button>
+      <button class="sub-tab" data-sub="campaldino-ristoranti" data-i18n="inf_tab_ristoranti">Restaurants</button>
+    </div>
+
+    <div class="sub-panel on" id="campaldino-regole"><details class="info-acc"><summary><span>🕐</span><span data-i18n="inf_cr0_t">Check-in à partir de 13h00</span></summary><div class="body" data-i18n="inf_cr0_b" data-i18n-html><p>Avant 8h00, il n’y a pas de personnel sur place. À partir de cette heure, vous pouvez venir déposer vos bagages, mais la chambre ne sera pas disponible tant qu’elle n’aura pas été libérée par le client précédent et nettoyée (avant 13h00).</p><p>Si vous ne trouvez pas notre personnel, vous trouverez dans le coffre-fort une clé unique pour ouvrir la porte d’entrée : utilisez-la pour entrer, puis remettez-la dans le coffre.</p><p>Vous pouvez laisser vos bagages dans l’armoire à porte miroir juste après la réception, à droite.</p><p>À votre retour, vous trouverez la clé de votre chambre dans le même coffre.</p></div></details><details class="info-acc"><summary><span>🕙</span><span data-i18n="inf_cr1_t">Départ avant 10h00</span></summary><div class="body" data-i18n="inf_cr1_b" data-i18n-html><p>Si le personnel n’est pas présent à votre départ, laissez la clé sur le comptoir de la réception.</p></div></details><details class="info-acc"><summary><span>🚗</span><span data-i18n="inf_cr2_t">Parking</span></summary><div class="body" data-i18n="inf_cr2_b" data-i18n-html><p>Via Campaldino et Via Cupa sont des rues privées de la copropriété : s’il y a de la place, le stationnement est gratuit.</p><p>Alternative : <b>Garage Di Nezza</b>, sous le bâtiment, entrée par Via Cupa : <b>+39 320 8667617</b>.<br>Lun–Sam 6h30–01h00 · Dim 7h00–11h00 et 19h00–23h00</p><p>25€/jour pour les véhicules standards (tarif plus élevé pour les voitures de grande valeur ou de grande taille).</p></div></details><details class="info-acc"><summary><span>🧳</span><span data-i18n="inf_cr3_t">Consigne à bagages</span></summary><div class="body" data-i18n="inf_cr3_b" data-i18n-html><p>Vous pouvez laisser gratuitement vos bagages dans l’armoire à miroir à droite de la réception et les récupérer dans la journée. Emportez la clé avec vous en sortant : vous ne la laisserez sur le comptoir de la réception qu’à votre retour, une fois les bagages récupérés.</p><p>Nous sommes un petit établissement avec peu de chambres, très sûr — la consigne, en revanche, n’est pas surveillée, nous ne pouvons donc pas être responsables de ce qui y est laissé : pour votre tranquillité, nous vous recommandons d’emporter avec vous vos objets auxquels vous tenez le plus.</p></div></details><details class="info-acc"><summary><span>🚇</span><span data-i18n="inf_cr4_t">Métro, bus et billets</span></summary><div class="body" data-i18n="inf_cr4_b" data-i18n-html><p><b>Métro :</b> Piazza Bologna – Ligne B, à 700 m (10 min à pied). Termini à 3 arrêts, Colisée à 5.<br>Horaires : dim–jeu 5h30–23h30 · ven–sam 5h30–01h30</p><p><b>Bus :</b> arrêt à quelques mètres de l’entrée. Utilisez Google Maps pour le meilleur itinéraire.</p><div class="pills"><span class="pill">1,50 € <small>100 min</small></span><span class="pill">7 € <small>24H</small></span><span class="pill">12,50 € <small>48H</small></span><span class="pill">18 € <small>72H</small></span></div><p style="margin-top:8px">🎟️ Dans le métro, les bureaux de tabac, les kiosques ou avec l’appli <a href="https://www.ticketappy.it">TicketAppy</a>.</p></div></details><details class="info-acc"><summary><span>📺</span><span data-i18n="inf_cr5_t">Netflix gratuit</span></summary><div class="body" data-i18n="inf_cr5_b" data-i18n-html><p>Netflix est gratuit : il suffit d’appuyer sur la touche dédiée de la télécommande pour y accéder.</p><p>Si vous trouvez le compte déconnecté, envoyez-nous par WhatsApp une photo du QR à l’écran : nous le réactivons aussitôt.</p></div></details><details class="info-acc"><summary><span>🤫</span><span data-i18n="inf_cr6_t">Heures de silence 22h00–08h00</span></summary><div class="body" data-i18n="inf_cr6_b" data-i18n-html><p>Merci de réduire au maximum le bruit pour garantir la tranquillité de tous les hôtes.</p></div></details><details class="info-acc"><summary><span>💡</span><span data-i18n="inf_cr7_t">Énergie et climatisation</span></summary><div class="body" data-i18n="inf_cr7_b" data-i18n-html><p>Éteignez lumières et appareils en sortant. <b>La climatisation doit toujours être éteinte en quittant la chambre.</b></p></div></details><details class="info-acc"><summary><span>🐾</span><span data-i18n="inf_cr8_t">Animaux domestiques</span></summary><div class="body" data-i18n="inf_cr8_b" data-i18n-html><p>Bienvenus gratuitement, dans le respect de la propreté et de la sécurité. Ils ne doivent pas monter sur les lits ni rester en liberté dans les espaces communs.</p></div></details><details class="info-acc"><summary><span>🚭</span><span data-i18n="inf_cr9_t">Interdiction de fumer</span></summary><div class="body" data-i18n="inf_cr9_b" data-i18n-html><p>Le logement est strictement non-fumeur.</p></div></details></div>
+
+    <div class="sub-panel" id="campaldino-numeri">
+      <div class="numeri-grid"><div class="numero-item">🚓 <b data-i18n="inf_num_emergenze">Urgences (Police/Carabinieri) :</b> 112</div><div class="numero-item">🚑 <b data-i18n="inf_num_medica">Urgence médicale :</b> 118</div><div class="numero-item">🚕 <b data-i18n="inf_num_taxi">Taxi Rome :</b> 06 3570</div><div class="numero-item">ℹ️ <b data-i18n="inf_num_info">Infos touristiques Rome :</b> 06 0606</div></div>
+    </div>
+
+    <div class="sub-panel" id="campaldino-servizi">
+      <div class="serv-grid"><div class="serv-card"><div class="serv-nome">🛒 Conad City</div><div class="serv-dettaglio" data-i18n="inf_cs0_d">Viale delle Provincie 156 — juste en face</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9084907,12.5210053" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="serv-card"><div class="serv-nome">🛒 Lidl</div><div class="serv-dettaglio" data-i18n="inf_cs1_d">Via della Lega Lombarda 32 — 5 min à pied</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.90864,12.52326" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="serv-card"><div class="serv-nome">🏧 ATM Banco BPM</div><div class="serv-dettaglio" data-i18n="inf_cs2_d">Viale delle Provincie 148 — le distributeur le plus proche</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9087598,12.5210798" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="serv-card"><div class="serv-nome">🧺 Lavanderia a gettoni Al.Ba.</div><div class="serv-dettaglio" data-i18n="inf_cs3_d">Via Giuseppe de Mattheis 11 — 5 min à pied</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9094028,12.5200431" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="serv-card"><div class="serv-nome">💊 Farmacia Caluori</div><div class="serv-dettaglio" data-i18n="inf_cs4_d">Piazzale delle Provincie 8 — la plus proche</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9096302,12.521481" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="serv-card"><div class="serv-nome">🚇 Metro Piazza Bologna</div><div class="serv-dettaglio" data-i18n="inf_cs5_d">Ligne B — 700 m, 10 min à pied</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9136626,12.5208135" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="serv-card"><div class="serv-nome">🅿️ Garage Di Nezza</div><div class="serv-dettaglio" data-i18n="inf_cs6_d">Entrée par Via Cupa 35 — parking souterrain</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9085477,12.5218817" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="serv-card"><div class="serv-nome">🏥 Pronto Soccorso Umberto I</div><div class="serv-dettaglio" data-i18n="inf_cs7_d">Viale del Policlinico 155 — urgences les plus proches</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9067826,12.5106437" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="serv-card"><div class="serv-nome">💊 Farmacia Piazza Bologna</div><div class="serv-dettaglio" data-i18n="inf_cs8_d">Piazza Bologna 19 — ouverte jusqu’à 22h, alternative</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9129592,12.5205207" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="serv-card"><div class="serv-nome">📮 Ufficio Postale</div><div class="serv-dettaglio" data-i18n="inf_cs9_d">Piazza Bologna 39 — cartes postales, colis, démarches</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9137245,12.5203352" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="serv-card"><div class="serv-nome">🚬 Tabaccheria</div><div class="serv-dettaglio" data-i18n="inf_cs10_d">Piazza Bologna 16/17 — tickets de métro, timbres, cigarettes</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9128888,12.5205306" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div></div>
+    </div>
+
+    <div class="sub-panel" id="campaldino-ristoranti">
+      <h3 class="rist-group-title" data-i18n="inf_rist_gruppo_zona">À proximité, à pied depuis l'établissement</h3>
+      <div class="rist-grid"><div class="rist-card"><div class="rist-top"><span class="rist-nome">☕ Bar Stendal</span></div><div class="rist-dettaglio">Piazzale delle Provincie 1 · a 50 m · € · ~3€</div><div class="rist-descr" data-i18n="inf_crrist0_d">Le café le plus proche : parfait pour le petit-déjeuner et une pâtisserie.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9090953,12.521502" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome">🔺 Trapizzino</span><span class="rist-rating">⭐ 4.5</span></div><div class="rist-dettaglio">Piazzale delle Provincie 9 · a 150 m · € · ~8€</div><div class="rist-descr" data-i18n="inf_crrist1_d">Street food romain : le triangle de pain chaud garni des sauces traditionnelles (boulettes, poulet chasseur).</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.90954,12.521587" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome">🍔 Burger King</span><span class="rist-rating">⭐ 4.3</span></div><div class="rist-dettaglio">Viale delle Provincie 136 · a 50 m · € · ~10€</div><div class="rist-descr" data-i18n="inf_crrist2_d">Fast food international, juste en bas : pratique pour un repas rapide.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9088508,12.5210473" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome">🥙 Milos Greek Food</span><span class="rist-rating">⭐ 4.4</span></div><div class="rist-dettaglio">Viale Regina Margherita 228 · a 700 m · € · ~15€</div><div class="rist-descr" data-i18n="inf_crrist3_d">Cuisine grecque authentique : souvlaki, pita et dolmades, avec de la musique grecque en fond.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9134907,12.5056942" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390683398501">🍝 StradaRomana</a></span><span class="rist-rating">⭐ 4.8</span></div><div class="rist-dettaglio">Via Teodorico 34 · a 600 m · €€ · ~28€</div><div class="rist-descr" data-i18n="inf_crrist4_d">Cuisine romaine, grillades et pizza dans un cadre soigné. Réputé pour son risotto aux langoustines.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9105217,12.5279991" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+393459836882">🍝 Manco</a></span><span class="rist-rating">⭐ 4.7</span></div><div class="rist-dettaglio">Via Adolfo Venturi 14 · a 600 m · €€ · ~30€</div><div class="rist-descr" data-i18n="inf_crrist5_d">Trattoria moderne et chaleureuse, excellente amatriciana. Dîner uniquement, réservation conseillée.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.918579,12.5250107" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390644237738">🍝 Da Enrico</a></span><span class="rist-rating">⭐ 4.4</span></div><div class="rist-dettaglio">Via Michele di Lando 28 · a 550 m · €€ · ~30€</div><div class="rist-descr" data-i18n="inf_crrist6_d">Trattoria de quartier à l’ambiance animée : boulettes mémorables et amatriciana.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9137907,12.5224039" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="https://www.thefork.it/ristorante/osteria-urbana-r390539" target="_blank" rel="noopener">🍷 Osteria Urbana</a></span><span class="rist-rating">⭐ 4.1</span></div><div class="rist-dettaglio">Via Bari 9 · a 600 m · €€ · ~30€</div><div class="rist-descr" data-i18n="inf_crrist7_d">L’une des carbonara les plus appréciées du quartier et d’excellents supplì ; personnel anglophone.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9110697,12.5147991" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390639743946">🍝 Taverna del Fuorisede</a></span><span class="rist-rating">⭐ 4.4</span></div><div class="rist-dettaglio">Via Giovanni da Procida 51 · a 450 m · €€ · ~25€</div><div class="rist-descr" data-i18n="inf_crrist8_d">Petite taverne à la cuisine romaine authentique et aux prix honnêtes : cacio e pepe et carbonara.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9112044,12.5246984" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390685382597">🦞 Puerto Fino</a></span><span class="rist-rating">⭐ 4.7</span></div><div class="rist-dettaglio">Via Eleonora d’Arborea 40 · a 500 m · €€€ · ~50€</div><div class="rist-descr" data-i18n="inf_crrist9_d">Poisson de qualité et belle carte des vins : le plat phare, les linguine au homard.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9118453,12.522873" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390697277922">🍷 Mamma Orso</a></span><span class="rist-rating">⭐ 4.8</span></div><div class="rist-dettaglio">Via Arezzo 17 · a 500 m · €€€ · ~45€</div><div class="rist-descr" data-i18n="inf_crrist10_d">Cuisine raffinée et créative, temple du vin. Dîner uniquement, réservation conseillée.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.910947,12.5183394" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390644236122">🐟 Da Franco</a></span><span class="rist-rating">⭐ 4.5</span></div><div class="rist-dettaglio">Via Stamira 23 · a 650 m · €€€ · ~40€</div><div class="rist-descr" data-i18n="inf_crrist11_d">Trattoria de poisson historique, adorée des Romains : risotto au homard et crus frais.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.913242,12.5234063" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+393276169222">🍣 Mojito Sushi</a></span><span class="rist-rating">⭐ 4.6</span></div><div class="rist-dettaglio">Via Padova 55 · a 450 m · €€ · ~25€</div><div class="rist-descr" data-i18n="inf_crrist12_d">Sushi et cuisine fusion avec cocktails, parmi les préférés du quartier. Aussi à volonté.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9108344,12.5201773" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome">🍨 Gelato Romano</span><span class="rist-rating">⭐ 4.9</span></div><div class="rist-dettaglio">Via Giacomo Boni 33 · a 750 m · € · ~4€</div><div class="rist-descr" data-i18n="inf_crrist13_d">Excellente glace artisanale, la mieux notée du quartier : ingrédients naturels et de saison.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9150989,12.5222429" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390630328071">🍸 Angry Monkey Bar</a></span><span class="rist-rating">⭐ 4.7</span></div><div class="rist-dettaglio">Viale delle Provincie 56 · a 350 m · €€ · ~12€</div><div class="rist-descr" data-i18n="inf_crrist14_d">Bar à gin à l’ambiance nocturne et à la bonne musique ; excellents cocktails et quelques plats.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9114738,12.5207033" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390687883707">🍹 Blend</a></span><span class="rist-rating">⭐ 4.6</span></div><div class="rist-dettaglio">Piazza Lotario 5 · a 700 m · €€ · ~12€</div><div class="rist-descr" data-i18n="inf_crrist15_d">Cocktails d’auteur et planches pour un apéritif soigné sur la place.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9148978,12.5222525" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div></div>
+      <h3 class="rist-group-title" style="margin-top:2rem;" data-i18n="inf_rist_gruppo_perle">✨ Perles de Rome (centre)</h3>
+      <div class="rist-grid"><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390685433182">⭐ Orma Roma</a></span><span class="rist-rating">⭐ 4.7</span></div><div class="rist-dettaglio">Via Boncompagni 31 · Veneto · €€€ · ~150€+</div><div class="rist-descr" data-i18n="inf_crrist16_d">⭐ 1 ÉTOILE MICHELIN. Haute cuisine créative du chef Roy Caceres, avec chef’s table. Une expérience d’exception : ~150€+ par personne, réservation obligatoire.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9084302,12.4933303" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome">🥖 All’Antico Vinaio</span><span class="rist-rating">⭐ 4.3</span></div><div class="rist-dettaglio">Piazza della Maddalena 3 · Pantheon · € · ~10€</div><div class="rist-descr" data-i18n="inf_crrist17_d">Les schiacciate légendaires généreusement garnies, l’institution florentine arrivée à Rome : toujours la file, mais ça avance vite.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.8999637,12.4764773" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390699700430">🍝 Tonnarello</a></span><span class="rist-rating">⭐ 4.9</span></div><div class="rist-dettaglio">Piazza Capranica 77 · Pantheon · €€ · ~22€</div><div class="rist-descr" data-i18n="inf_crrist18_d">Pâtes romaines authentiques à deux pas du Panthéon : carbonara, cacio e pepe et supplì.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.8997903,12.4777055" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390654349921">🍝 Trattoria Antonio al Pantheon</a></span><span class="rist-rating">⭐ 4.7</span></div><div class="rist-dettaglio">Via dei Pastini 12 · Pantheon · €€ · ~30€</div><div class="rist-descr" data-i18n="inf_crrist19_d">Trattoria intime au plafond peint : amatriciana et tiramisù mémorables.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.8994482,12.4775991" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome">🍝 Da Enzo al 29</span><span class="rist-rating">⭐ 4.3</span></div><div class="rist-dettaglio">Via dei Vascellari 29 · Trastevere · €€ · ~30€</div><div class="rist-descr" data-i18n="inf_crrist20_d">Institution romaine authentique au Trastevere : carbonara et queue de bœuf. Pas de réservation, mieux vaut arriver tôt.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.8880847,12.4778554" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390657460800">🧀 Felice a Testaccio</a></span><span class="rist-rating">⭐ 4.3</span></div><div class="rist-dettaglio">Via Mastro Giorgio 29 · Testaccio · €€ · ~35€</div><div class="rist-descr" data-i18n="inf_crrist21_d">Un temple de la tradition : la cacio e pepe est mélangée à table. Réservation obligatoire.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.8785544,12.4774541" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390655260360">🍝 Osteria del Grillo</a></span><span class="rist-rating">⭐ 4.7</span></div><div class="rist-dettaglio">Via del Seminario 110 · Monti · €€ · ~25€</div><div class="rist-descr" data-i18n="inf_crrist22_d">L’une des meilleures carbonara, porchetta et boulettes, dans un cadre romantique et non touristique.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.8990759,12.4779588" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390668808074">🌱 Origano Campo de’ Fiori</a></span><span class="rist-rating">⭐ 4.6</span></div><div class="rist-dettaglio">Largo dei Chiavari 84 · Campo de’ Fiori · €€ · ~25€</div><div class="rist-descr" data-i18n="inf_crrist23_d">La meilleure pizza végane de Rome (avec des options classiques) : pâte moelleuse et excellent fromage végétal.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.8962888,12.4739083" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+393404848596">🍕 Pizzeria della Madonna dei Monti</a></span><span class="rist-rating">⭐ 4.7</span></div><div class="rist-dettaglio">Via della Madonna dei Monti 110 · Monti · € · ~15€</div><div class="rist-descr" data-i18n="inf_crrist24_d">Pizza napolitaine de qualité à deux pas du Colisée, à prix honnêtes.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.8938333,12.4880582" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="https://salumeriaroscioli.com/en/pages/prenota" target="_blank" rel="noopener">🍷 Roscioli</a></span><span class="rist-rating">⭐ 4.3</span></div><div class="rist-dettaglio">Via dei Giubbonari 21 · Campo de’ Fiori · €€€ · ~55€</div><div class="rist-descr" data-i18n="inf_crrist25_d">Une expérience gourmet entre charcuteries, fromages et la célèbre cacio e pepe, avec une carte des vins exceptionnelle.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.894256,12.4742417" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div></div>
+    </div>
+    </div>
+  <div class="info-panel" id="panel-lorenzo">
+    <div class="info-subnav">
+      <button class="sub-tab on" data-sub="lorenzo-regole" data-i18n="inf_tab_regole">Règles</button>
+      <button class="sub-tab" data-sub="lorenzo-numeri" data-i18n="inf_tab_numeri">Numéros utiles</button>
+      <button class="sub-tab" data-sub="lorenzo-servizi" data-i18n="inf_tab_servizi">Services</button>
+      <button class="sub-tab" data-sub="lorenzo-ristoranti" data-i18n="inf_tab_ristoranti">Restaurants</button>
+    </div>
+
+    <div class="sub-panel on" id="lorenzo-regole"><details class="info-acc"><summary><span>🕐</span><span data-i18n="inf_lr0_t">Check-in à partir de 13h00</span></summary><div class="body" data-i18n="inf_lr0_b" data-i18n-html><p>Avant 8h00, il n’y a pas de personnel sur place. À partir de cette heure, vous pouvez venir déposer vos bagages, mais la chambre ne sera pas disponible tant qu’elle n’aura pas été libérée par le client précédent et nettoyée (avant 13h00).</p><p>Si vous ne trouvez pas notre personnel, vous trouverez dans le coffre-fort une clé unique pour ouvrir la porte d’entrée : utilisez-la pour entrer, puis remettez-la dans le coffre.</p><p>Vous pouvez laisser vos bagages dans le petit local juste après l’entrée, à droite.</p><p>À votre retour, vous trouverez la clé de votre chambre dans le même coffre.</p></div></details><details class="info-acc"><summary><span>🕙</span><span data-i18n="inf_lr1_t">Départ avant 10h00</span></summary><div class="body" data-i18n="inf_lr1_b" data-i18n-html><p>Si le personnel n’est pas présent à votre départ, laissez la clé sur le comptoir de la réception.</p></div></details><details class="info-acc"><summary><span>🚗</span><span data-i18n="inf_lr2_t">Parking</span></summary><div class="body" data-i18n="inf_lr2_b" data-i18n-html><p>Accord avec <b>Garage Bologna</b>, à environ 200 m : Via Lorenzo il Magnifico 83, tél <b>+39 06 4424 2664</b>.<br>Lun–Sam 6h00–01h00 · Dim 6h00–10h00 et 19h00–01h00</p><p>25€/jour pour les véhicules standards (tarif plus élevé pour les voitures de grande valeur ou de grande taille).</p><p>Il y a un garage plus proche, juste à droite de notre entrée, mais ses tarifs sont bien plus élevés : à vous de voir.</p></div></details><details class="info-acc"><summary><span>🧳</span><span data-i18n="inf_lr3_t">Consigne à bagages</span></summary><div class="body" data-i18n="inf_lr3_b" data-i18n-html><p>Vous pouvez laisser gratuitement vos bagages dans le petit local à la porte blanche, à droite de la réception, et les récupérer dans la journée. Emportez la clé avec vous en sortant : vous ne la laisserez sur le comptoir de la réception qu’à votre retour, une fois les bagages récupérés.</p><p>Nous sommes un petit établissement avec peu de chambres, très sûr — la consigne, en revanche, n’est pas surveillée, nous ne pouvons donc pas être responsables de ce qui y est laissé : pour votre tranquillité, nous vous recommandons d’emporter avec vous vos objets auxquels vous tenez le plus.</p></div></details><details class="info-acc"><summary><span>🚇</span><span data-i18n="inf_lr4_t">Métro, bus et billets</span></summary><div class="body" data-i18n="inf_lr4_b" data-i18n-html><p><b>Métro/Gare de Tiburtina :</b> Ligne B, à 10 m (moins d’1 min à pied) — aussi une gare pour les trains à grande vitesse et régionaux. Termini à 4 arrêts, Colisée à 6.<br>Horaires métro : dim–jeu 5h30–23h30 · ven–sam 5h30–01h30</p><p><b>Bus :</b> arrêt à quelques mètres de l’entrée. Utilisez Google Maps pour le meilleur itinéraire.</p><div class="pills"><span class="pill">1,50 € <small>100 min</small></span><span class="pill">7 € <small>24H</small></span><span class="pill">12,50 € <small>48H</small></span><span class="pill">18 € <small>72H</small></span></div><p style="margin-top:8px">🎟️ Dans le métro, les bureaux de tabac, les kiosques ou avec l’appli <a href="https://www.ticketappy.it">TicketAppy</a>.</p></div></details><details class="info-acc"><summary><span>📺</span><span data-i18n="inf_lr5_t">Netflix gratuit</span></summary><div class="body" data-i18n="inf_lr5_b" data-i18n-html><p>Netflix est gratuit : appuyez sur la touche dédiée de la télécommande, ou sélectionnez l’entrée HDMI dédiée sur la télé pour accéder au menu et choisissez l’icône Netflix.</p><p>Si vous trouvez le compte déconnecté, envoyez-nous par WhatsApp une photo du QR à l’écran : nous le réactivons aussitôt.</p></div></details><details class="info-acc"><summary><span>🤫</span><span data-i18n="inf_lr6_t">Heures de silence 22h00–08h00</span></summary><div class="body" data-i18n="inf_lr6_b" data-i18n-html><p>Merci de réduire au maximum le bruit pour garantir la tranquillité de tous les hôtes.</p></div></details><details class="info-acc"><summary><span>💡</span><span data-i18n="inf_lr7_t">Énergie et climatisation</span></summary><div class="body" data-i18n="inf_lr7_b" data-i18n-html><p>Éteignez lumières et appareils en sortant. <b>La climatisation doit toujours être éteinte en quittant la chambre.</b></p></div></details><details class="info-acc"><summary><span>🐾</span><span data-i18n="inf_lr8_t">Animaux domestiques</span></summary><div class="body" data-i18n="inf_lr8_b" data-i18n-html><p>Bienvenus gratuitement, dans le respect de la propreté et de la sécurité. Ils ne doivent pas monter sur les lits ni rester en liberté dans les espaces communs.</p></div></details><details class="info-acc"><summary><span>🚭</span><span data-i18n="inf_lr9_t">Interdiction de fumer</span></summary><div class="body" data-i18n="inf_lr9_b" data-i18n-html><p>Le logement est strictement non-fumeur.</p></div></details><details class="info-acc"><summary><span>💧</span><span data-i18n="inf_lr10_t">Jacuzzi dans la chambre</span></summary><div class="body" data-i18n="inf_lr10_b" data-i18n-html><p>Votre chambre est équipée d’une baignoire à hydromassage, prête à l’emploi et incluse dans le séjour.</p><p>Attention à l’interrupteur : si l’hydromassage ne démarre pas, vérifiez que l’interrupteur près de la lumière de la salle de bain est activé.</p></div></details></div>
+
+    <div class="sub-panel" id="lorenzo-numeri">
+      <div class="numeri-grid"><div class="numero-item">🚓 <b data-i18n="inf_num_emergenze">Urgences (Police/Carabinieri) :</b> 112</div><div class="numero-item">🚑 <b data-i18n="inf_num_medica">Urgence médicale :</b> 118</div><div class="numero-item">🚕 <b data-i18n="inf_num_taxi">Taxi Rome :</b> 06 3570</div><div class="numero-item">ℹ️ <b data-i18n="inf_num_info">Infos touristiques Rome :</b> 06 0606</div><div class="numero-item">🏥 <b data-i18n="inf_num_ps">Urgences les plus proches :</b> Osp. Sandro Pertini, Via dei Monti Tiburtini 385</div></div>
+    </div>
+
+    <div class="sub-panel" id="lorenzo-servizi">
+      <div class="serv-grid"><div class="serv-card"><div class="serv-nome">🛒 Market Magnificio</div><div class="serv-dettaglio" data-i18n="inf_ls0_d">Via Lorenzo il Magnifico 55 — l’épicerie la plus proche</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.912222,12.5252672" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="serv-card"><div class="serv-nome">💊 Farmacia Lorenzo il Magnifico</div><div class="serv-dettaglio" data-i18n="inf_ls1_d">Via Lorenzo il Magnifico 56 — la plus proche</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9127643,12.5228587" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="serv-card"><div class="serv-nome">🏧 Bancomat Mediobanca</div><div class="serv-dettaglio" data-i18n="inf_ls2_d">Piazza Bologna 12 — le plus proche</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.912732,12.5209393" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="serv-card"><div class="serv-nome">🧺 Lavanderia Onda Blu</div><div class="serv-dettaglio" data-i18n="inf_ls3_d">Via Giuseppe Marcotti 52 — libre-service, bien notée</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9094291,12.5394627" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="serv-card"><div class="serv-nome">🚬 Tabaccheria Magnifico</div><div class="serv-dettaglio" data-i18n="inf_ls4_d">Via Giovanni da Procida 24 — tickets de métro, timbres</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9122801,12.5250464" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="serv-card"><div class="serv-nome">📮 Ufficio Postale</div><div class="serv-dettaglio" data-i18n="inf_ls5_d">Via Giuseppe Marcotti 45 — pour cartes postales et colis</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9096223,12.5392195" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="serv-card"><div class="serv-nome">🏥 Pronto Soccorso Sandro Pertini</div><div class="serv-dettaglio" data-i18n="inf_ls6_d">Via dei Monti Tiburtini 385 — urgences 24h/24</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9205526,12.5380699" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="serv-card"><div class="serv-nome">🚇 Metro/Stazione Tiburtina</div><div class="serv-dettaglio" data-i18n="inf_ls7_d">Ligne B — 10 m, moins d’1 min à pied, aussi une gare grande vitesse</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9111184,12.5314223" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="serv-card"><div class="serv-nome">🅿️ Garage Bologna</div><div class="serv-dettaglio" data-i18n="inf_ls8_d">Via Lorenzo il Magnifico 83 — parking payant</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9119992,12.525884" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div></div>
+    </div>
+
+    <div class="sub-panel" id="lorenzo-ristoranti">
+      <h3 class="rist-group-title" data-i18n="inf_rist_gruppo_zona">À proximité, à pied depuis l'établissement</h3>
+      <div class="rist-grid"><div class="rist-card"><div class="rist-top"><span class="rist-nome">☕ Roma Bar</span></div><div class="rist-dettaglio">Circonvallazione Nomentana 546 · a 50 m · € · ~3€</div><div class="rist-descr" data-i18n="inf_lrrist0_d">Le café juste en face : parfait pour le petit-déjeuner et un café rapide.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9108676,12.5285824" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome">🔺 Trapizzino</span><span class="rist-rating">⭐ 4.5</span></div><div class="rist-dettaglio">Piazzale delle Provincie 9 · a 700 m · € · ~8€</div><div class="rist-descr" data-i18n="inf_lrrist1_d">Street food romain : le triangle de pain chaud garni des sauces traditionnelles (boulettes, poulet chasseur).</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.90954,12.521587" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome">🍔 Smash Tag</span><span class="rist-rating">⭐ 4.4</span></div><div class="rist-dettaglio">Via Michele di Lando 22 · a 500 m · € · ~13€</div><div class="rist-descr" data-i18n="inf_lrrist2_d">Burgers de qualité (smash burger), cités parmi les meilleurs d’Italie : pain moelleux et viande fraîche.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9137783,12.5222918" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome">🥙 Milos Greek Food</span><span class="rist-rating">⭐ 4.4</span></div><div class="rist-dettaglio">Viale Regina Margherita 228 · a 900 m · € · ~15€</div><div class="rist-descr" data-i18n="inf_lrrist3_d">Cuisine grecque authentique : souvlaki, pita et dolmades, avec de la musique grecque en fond.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9134907,12.5056942" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390683398501">🍝 StradaRomana</a></span><span class="rist-rating">⭐ 4.8</span></div><div class="rist-dettaglio">Via Teodorico 34 · a 250 m · €€ · ~28€</div><div class="rist-descr" data-i18n="inf_lrrist4_d">Cuisine romaine, grillades et pizza dans un cadre soigné. Réputé pour son risotto aux langoustines.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9105217,12.5279991" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+393459836882">🍝 Manco</a></span><span class="rist-rating">⭐ 4.7</span></div><div class="rist-dettaglio">Via Adolfo Venturi 14 · a 500 m · €€ · ~30€</div><div class="rist-descr" data-i18n="inf_lrrist5_d">Trattoria moderne et chaleureuse, excellente amatriciana. Dîner uniquement, réservation conseillée.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.918579,12.5250107" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390644237738">🍝 Da Enrico</a></span><span class="rist-rating">⭐ 4.4</span></div><div class="rist-dettaglio">Via Michele di Lando 28 · a 550 m · €€ · ~30€</div><div class="rist-descr" data-i18n="inf_lrrist6_d">Trattoria de quartier à l’ambiance animée : boulettes mémorables et amatriciana.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9137907,12.5224039" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="https://www.thefork.it/ristorante/osteria-urbana-r390539" target="_blank" rel="noopener">🍷 Osteria Urbana</a></span><span class="rist-rating">⭐ 4.1</span></div><div class="rist-dettaglio">Via Bari 9 · a 650 m · €€ · ~30€</div><div class="rist-descr" data-i18n="inf_lrrist7_d">L’une des carbonara les plus appréciées du quartier et d’excellents supplì ; personnel anglophone.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9110697,12.5147991" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390639743946">🍝 Taverna del Fuorisede</a></span><span class="rist-rating">⭐ 4.4</span></div><div class="rist-dettaglio">Via Giovanni da Procida 51 · a 550 m · €€ · ~25€</div><div class="rist-descr" data-i18n="inf_lrrist8_d">Petite taverne à la cuisine romaine authentique et aux prix honnêtes : cacio e pepe et carbonara.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9112044,12.5246984" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390685382597">🦞 Puerto Fino</a></span><span class="rist-rating">⭐ 4.7</span></div><div class="rist-dettaglio">Via Eleonora d’Arborea 40 · a 550 m · €€€ · ~50€</div><div class="rist-descr" data-i18n="inf_lrrist9_d">Poisson de qualité et belle carte des vins : le plat phare, les linguine au homard.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9118453,12.522873" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390697277922">🍷 Mamma Orso</a></span><span class="rist-rating">⭐ 4.8</span></div><div class="rist-dettaglio">Via Arezzo 17 · a 700 m · €€€ · ~45€</div><div class="rist-descr" data-i18n="inf_lrrist10_d">Cuisine raffinée et créative, temple du vin. Dîner uniquement, réservation conseillée.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.910947,12.5183394" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390644236122">🐟 Da Franco</a></span><span class="rist-rating">⭐ 4.5</span></div><div class="rist-dettaglio">Via Stamira 23 · a 500 m · €€€ · ~40€</div><div class="rist-descr" data-i18n="inf_lrrist11_d">Trattoria de poisson historique, adorée des Romains : risotto au homard et crus frais.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.913242,12.5234063" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+393276169222">🍣 Mojito Sushi</a></span><span class="rist-rating">⭐ 4.6</span></div><div class="rist-dettaglio">Via Padova 55 · a 600 m · €€ · ~25€</div><div class="rist-descr" data-i18n="inf_lrrist12_d">Sushi et cuisine fusion avec cocktails, parmi les préférés du quartier. Aussi à volonté.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9108344,12.5201773" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome">🍨 Gelato Romano</span><span class="rist-rating">⭐ 4.9</span></div><div class="rist-dettaglio">Via Giacomo Boni 33 · a 600 m · € · ~4€</div><div class="rist-descr" data-i18n="inf_lrrist13_d">Excellente glace artisanale, la mieux notée du quartier : ingrédients naturels et de saison.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9150989,12.5222429" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390630328071">🍸 Angry Monkey Bar</a></span><span class="rist-rating">⭐ 4.7</span></div><div class="rist-dettaglio">Viale delle Provincie 56 · a 550 m · €€ · ~12€</div><div class="rist-descr" data-i18n="inf_lrrist14_d">Bar à gin à l’ambiance nocturne et à la bonne musique ; excellents cocktails et quelques plats.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9114738,12.5207033" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390687883707">🍹 Blend</a></span><span class="rist-rating">⭐ 4.6</span></div><div class="rist-dettaglio">Piazza Lotario 5 · a 700 m · €€ · ~12€</div><div class="rist-descr" data-i18n="inf_lrrist15_d">Cocktails d’auteur et planches pour un apéritif soigné sur la place.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9148978,12.5222525" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div></div>
+      <h3 class="rist-group-title" style="margin-top:2rem;" data-i18n="inf_rist_gruppo_perle">✨ Perles de Rome (centre)</h3>
+      <div class="rist-grid"><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390685433182">⭐ Orma Roma</a></span><span class="rist-rating">⭐ 4.7</span></div><div class="rist-dettaglio">Via Boncompagni 31 · Veneto · €€€ · ~150€+</div><div class="rist-descr" data-i18n="inf_lrrist16_d">⭐ 1 ÉTOILE MICHELIN. Haute cuisine créative du chef Roy Caceres, avec chef’s table. Une expérience d’exception : ~150€+ par personne, réservation obligatoire.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.9084302,12.4933303" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome">🥖 All’Antico Vinaio</span><span class="rist-rating">⭐ 4.3</span></div><div class="rist-dettaglio">Piazza della Maddalena 3 · Pantheon · € · ~10€</div><div class="rist-descr" data-i18n="inf_lrrist17_d">Les schiacciate légendaires généreusement garnies, l’institution florentine arrivée à Rome : toujours la file, mais ça avance vite.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.8999637,12.4764773" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390699700430">🍝 Tonnarello</a></span><span class="rist-rating">⭐ 4.9</span></div><div class="rist-dettaglio">Piazza Capranica 77 · Pantheon · €€ · ~22€</div><div class="rist-descr" data-i18n="inf_lrrist18_d">Pâtes romaines authentiques à deux pas du Panthéon : carbonara, cacio e pepe et supplì.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.8997903,12.4777055" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390654349921">🍝 Trattoria Antonio al Pantheon</a></span><span class="rist-rating">⭐ 4.7</span></div><div class="rist-dettaglio">Via dei Pastini 12 · Pantheon · €€ · ~30€</div><div class="rist-descr" data-i18n="inf_lrrist19_d">Trattoria intime au plafond peint : amatriciana et tiramisù mémorables.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.8994482,12.4775991" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome">🍝 Da Enzo al 29</span><span class="rist-rating">⭐ 4.3</span></div><div class="rist-dettaglio">Via dei Vascellari 29 · Trastevere · €€ · ~30€</div><div class="rist-descr" data-i18n="inf_lrrist20_d">Institution romaine authentique au Trastevere : carbonara et queue de bœuf. Pas de réservation, mieux vaut arriver tôt.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.8880847,12.4778554" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390657460800">🧀 Felice a Testaccio</a></span><span class="rist-rating">⭐ 4.3</span></div><div class="rist-dettaglio">Via Mastro Giorgio 29 · Testaccio · €€ · ~35€</div><div class="rist-descr" data-i18n="inf_lrrist21_d">Un temple de la tradition : la cacio e pepe est mélangée à table. Réservation obligatoire.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.8785544,12.4774541" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390655260360">🍝 Osteria del Grillo</a></span><span class="rist-rating">⭐ 4.7</span></div><div class="rist-dettaglio">Via del Seminario 110 · Monti · €€ · ~25€</div><div class="rist-descr" data-i18n="inf_lrrist22_d">L’une des meilleures carbonara, porchetta et boulettes, dans un cadre romantique et non touristique.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.8990759,12.4779588" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+390668808074">🌱 Origano Campo de’ Fiori</a></span><span class="rist-rating">⭐ 4.6</span></div><div class="rist-dettaglio">Largo dei Chiavari 84 · Campo de’ Fiori · €€ · ~25€</div><div class="rist-descr" data-i18n="inf_lrrist23_d">La meilleure pizza végane de Rome (avec des options classiques) : pâte moelleuse et excellent fromage végétal.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.8962888,12.4739083" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="tel:+393404848596">🍕 Pizzeria della Madonna dei Monti</a></span><span class="rist-rating">⭐ 4.7</span></div><div class="rist-dettaglio">Via della Madonna dei Monti 110 · Monti · € · ~15€</div><div class="rist-descr" data-i18n="inf_lrrist24_d">Pizza napolitaine de qualité à deux pas du Colisée, à prix honnêtes.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.8938333,12.4880582" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div><div class="rist-card"><div class="rist-top"><span class="rist-nome"><a href="https://salumeriaroscioli.com/en/pages/prenota" target="_blank" rel="noopener">🍷 Roscioli</a></span><span class="rist-rating">⭐ 4.3</span></div><div class="rist-dettaglio">Via dei Giubbonari 21 · Campo de’ Fiori · €€€ · ~55€</div><div class="rist-descr" data-i18n="inf_lrrist25_d">Une expérience gourmet entre charcuteries, fromages et la célèbre cacio e pepe, avec une carte des vins exceptionnelle.</div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=41.894256,12.4742417" target="_blank" rel="noopener" data-i18n="inf_naviga">🧭 Naviguer</a></div></div>
+    </div>
+    </div>
+
+</main>
+<footer>
+  <div class="footer-top">
+    <span class="footer-brand"><span data-i18n="foot_tagline">InternoUno — À Rome depuis 2007</span></span>
+    <div class="footer-social">
+      <a class="social-icon whatsapp" href="https://wa.me/393922999914" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="#fff" stroke="none"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2m0 18.13h-.01c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.25-4.37c0-4.52 3.68-8.2 8.21-8.2 2.19 0 4.25.86 5.8 2.4a8.15 8.15 0 0 1 2.4 5.8c0 4.53-3.68 8.21-8.21 8.21m4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.96-.14.17-.29.19-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.13-.56-1.36-.77-1.86-.2-.49-.41-.42-.56-.43h-.48c-.16 0-.42.06-.65.31-.22.24-.85.84-.85 2.04s.87 2.37 1 2.53c.12.17 1.7 2.6 4.12 3.65.58.25 1.03.4 1.38.51.58.19 1.11.16 1.53.1.47-.07 1.46-.6 1.66-1.18.21-.58.21-1.07.14-1.18-.06-.11-.23-.17-.48-.29"/></svg>
+      </a>
+      <a class="social-icon instagram" href="https://www.instagram.com/internounoguesthouse/" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6" fill="#fff" stroke="none"/></svg>
+      </a>
+      <a class="social-icon facebook" href="https://www.facebook.com/internounobb" target="_blank" rel="noopener" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" fill="#fff" stroke="none"><path d="M14 22v-8h2.7l.4-3.1H14V9c0-.9.25-1.5 1.53-1.5H17V4.7C16.71 4.66 15.71 4.57 14.55 4.57c-2.42 0-4.08 1.48-4.08 4.19V11H7.75v3.1h2.72V22h3.53z"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="footer-info">
+    <span><span data-i18n="foot_addr">Via Campaldino 6 · Via Lorenzo il Magnifico 158, 00162 Rome</span></span>
+    <a href="tel:+393922999914">+39 392 299 9914</a>
+    <a href="mailto:info@interno1.it">info@interno1.it</a>
+  </div>
+  <div class="footer-info" style="margin-top:0.5rem; opacity:0.6; font-size:0.68rem;">
+    <a href="/privacy-policy/">Privacy Policy</a>
+    <a href="/cookies-information/">Cookie Policy</a>
+    <a href="/legal-information/">Informazioni legali</a>
+    <span>&middot;</span>
+    <span>CIN IT058091B4JUJ6RTT3 / IT058091B4384CNHJ7</span>
+    <span>&middot;</span>
+    <span>P.IVA 09336091005</span>
+  </div>
+</footer>
+
+<script>
+  // I video animati a volte vengono messi in pausa dal sistema (risparmio energetico) — li si fa ripartire automaticamente
+  (function(){
+    var videos = document.querySelectorAll('video');
+    if (!videos.length) return;
+    function tryPlay(v){
+      var p = v.play();
+      if (p && p.catch) p.catch(function(){});
+    }
+    videos.forEach(function(v){
+      v.addEventListener('pause', function(){ if (!document.hidden) tryPlay(v); });
+    });
+    document.addEventListener('visibilitychange', function(){
+      if (!document.hidden) videos.forEach(tryPlay);
+    });
+    setInterval(function(){
+      if (!document.hidden) videos.forEach(function(v){ if (v.paused) tryPlay(v); });
+    }, 4000);
+  })();
+</script>
+
+<script>
+  (function(){
+    var btn = document.getElementById('menuToggle');
+    var nav = document.querySelector('header nav');
+    var backdrop = document.getElementById('navBackdrop');
+    if (!btn || !nav) return;
+    function toggle(){
+      btn.classList.toggle('open');
+      nav.classList.toggle('open');
+      if (backdrop) backdrop.classList.toggle('open');
+    }
+    btn.addEventListener('click', toggle);
+    if (backdrop) backdrop.addEventListener('click', toggle);
+    nav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        btn.classList.remove('open');
+        nav.classList.remove('open');
+        if (backdrop) backdrop.classList.remove('open');
+      });
+    });
+  })();
+</script>
+<script>
+  (function(){
+    var tabs = document.querySelectorAll('.roma-tab');
+    var panels = document.querySelectorAll('.info-panel');
+    tabs.forEach(function(tab){
+      tab.addEventListener('click', function(){
+        tabs.forEach(function(t){ t.classList.remove('on'); });
+        panels.forEach(function(p){ p.classList.remove('on'); });
+        tab.classList.add('on');
+        document.getElementById('panel-' + tab.dataset.target).classList.add('on');
+      });
+    });
+
+    var subTabs = document.querySelectorAll('.sub-tab');
+    subTabs.forEach(function(st){
+      st.addEventListener('click', function(){
+        var group = st.closest('.info-panel');
+        group.querySelectorAll('.sub-tab').forEach(function(t){ t.classList.remove('on'); });
+        group.querySelectorAll('.sub-panel').forEach(function(p){ p.classList.remove('on'); });
+        st.classList.add('on');
+        document.getElementById(st.dataset.sub).classList.add('on');
+      });
+    });
+  })();
+</script>
+
+<script src="/assets/chat-widget.js"></script>
+
+<script src="/assets/reveal.js"></script>
+  <script>window.IU_FORCE_LANG="fr";</script>
+  <script src="/assets/translations.js"></script>
+  <script src="/assets/i18n.js"></script>
+</body>
+</html>
