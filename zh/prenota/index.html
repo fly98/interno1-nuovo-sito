@@ -292,11 +292,17 @@
   .contact-status.err{ color:#c0392b; }
   .booking-frame-wrap{
     width:100%;
-    height:1130px;
+    /* il riquadro occupa esattamente lo schermo visibile sotto l'intestazione:
+       così si scorre solo dentro il riquadro, non pagina + riquadro */
+    height:calc(100vh - var(--hh,72px) - 24px);
+    height:calc(100dvh - var(--hh,72px) - 24px);
+    min-height:480px;
     overflow:hidden;
     position:relative;
     border-radius:14px;
     background:#fff;
+    box-shadow:0 6px 24px rgba(0,0,0,.08);
+    scroll-margin-top:calc(var(--hh,72px) + 12px);
   }
   .booking-frame-wrap iframe{
     position:absolute;
@@ -306,8 +312,24 @@
     border:none;
     display:block;
   }
+  .bk-hint{
+    position:fixed; left:50%; bottom:22px; transform:translateX(-50%);
+    background:rgba(20,22,28,.88); color:#fff; font-size:.85rem; line-height:1.3;
+    padding:.6rem 1rem .6rem .8rem; border-radius:999px; display:flex; align-items:center; gap:.5rem;
+    pointer-events:none; z-index:20; max-width:min(70vw,340px); text-align:left;
+    transition:opacity .5s ease; box-shadow:0 4px 16px rgba(0,0,0,.25);
+  }
+  .bk-hint{ animation:bkBounce 1.6s ease-in-out infinite; }
+  .bk-hint.hide{ opacity:0; }
+  @keyframes bkBounce{ 0%,100%{transform:translate(-50%,-2px)} 50%{transform:translate(-50%,5px)} }
+  .bk-open{ display:block; text-align:center; margin:.9rem 0 0; font-size:.85rem; color:#9a5b1f; }
   @media (max-width:640px){
-    .booking-frame-wrap{ height:1130px; }
+    .page-hero{ padding:1.1rem 5vw 1.2rem; }
+    .page-hero p{ display:none; }
+    .page-hero .eyebrow{ margin-bottom:.4rem; }
+    .page-hero h1{ font-size:1.7rem; }
+    main.bk-main{ padding:.6rem 2.5vw 2rem !important; }
+    .booking-frame-wrap{ border-radius:10px; }
   }
 </style>
 <link rel="stylesheet" href="/assets/chat-widget.css">
@@ -359,10 +381,12 @@
   <p data-i18n="bk_sub">在下方直接选择日期和房间——无需跳转到其他网站。</p>
 </section>
 
-<main style="max-width:900px; margin:0 auto; padding:2rem 5vw 4rem;">
-  <div class="booking-frame-wrap">
-    <iframe id="bookingIframe" src="" title="Prenotazione InternoUno" loading="lazy"></iframe>
+<main class="bk-main" style="max-width:900px; margin:0 auto; padding:1.5rem 5vw 3rem;">
+  <div class="booking-frame-wrap" id="bookingWrap">
+    <iframe id="bookingIframe" src="" title="Prenotazione InternoUno"></iframe>
+    <div class="bk-hint" id="bkHint"><span data-i18n="bk_scroll_hint">↕ 在框内滚动以查看所有可用房间</span></div>
   </div>
+  <a class="bk-open" id="bkOpen" href="https://internouno.amenitiz.io/it/booking/room" target="_blank" rel="noopener" data-i18n="bk_open_full">想要全屏？在新页面中打开预订 ↗</a>
 </main>
 <footer>
   <div class="footer-top">
@@ -505,7 +529,47 @@
       var lang = window.IU_CURRENT_LANG || 'it';
       var url = bookingUrl(lang);
       if (iframe.getAttribute('src') !== url) iframe.src = url;
+      var o = document.getElementById('bkOpen');
+      if (o) o.href = url.split('#')[0];
     }
+    // altezza dell'intestazione fissa -> variabile CSS usata dal riquadro
+    function setHH(){
+      var h = document.querySelector('header');
+      if (h) document.documentElement.style.setProperty('--hh', h.offsetHeight + 'px');
+    }
+    setHH(); window.addEventListener('resize', setHH);
+    // il suggerimento "scorri" sparisce appena l'ospite tocca il riquadro
+    // (la finestra perde il focus a favore dell'iframe) o dopo 12 secondi
+    var hint = document.getElementById('bkHint');
+    function hideHint(){ if (hint){ hint.classList.add('gone'); hint.style.opacity='0'; } }
+    window.addEventListener('blur', function(){
+      setTimeout(function(){ if (document.activeElement && document.activeElement.id === 'bookingIframe') hideHint(); }, 0);
+    });
+    // resta visibile finché il riquadro arriva in fondo allo schermo; sparisce dopo 15 s dalla prima comparsa
+    var shownAt = 0;
+    function syncHint(){
+      if (!hint || hint.classList.contains('gone')) return;
+      var w = document.getElementById('bookingWrap'); if (!w) return;
+      var r = w.getBoundingClientRect();
+      var visible = r.top < innerHeight - 80 && r.bottom > innerHeight - 10;
+      hint.style.opacity = visible ? '' : '0';
+      if (visible && !shownAt){ shownAt = Date.now(); setTimeout(hideHint, 15000); }
+    }
+    window.addEventListener('scroll', syncHint, {passive:true}); window.addEventListener('resize', syncHint); syncHint();
+    // quando l'ospite scorre la pagina oltre il titolo, il riquadro si allinea da solo allo schermo
+    // quando l'ospite smette di scorrere la pagina e il riquadro è a metà, lo allinea allo schermo (una volta)
+    var snapped = false, tmr = null;
+    function trySnap(){
+      if (snapped) return;
+      var w = document.getElementById('bookingWrap'); if (!w) return;
+      var hh = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--hh')) || 72;
+      var top = w.getBoundingClientRect().top, target = hh + 12;
+      if (window.scrollY > 20 && top > target + 6 && top < innerHeight * 0.7){
+        snapped = true;
+        window.scrollBy({top: top - target, behavior:'smooth'});
+      }
+    }
+    window.addEventListener('scroll', function(){ clearTimeout(tmr); tmr = setTimeout(trySnap, 160); }, {passive:true});
     if (document.readyState === 'loading'){
       document.addEventListener('DOMContentLoaded', setSrc);
     } else {
