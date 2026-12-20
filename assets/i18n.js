@@ -7,6 +7,11 @@
   // rileva la lingua: 1) scelta salvata  2) lingua browser  3) inglese
   function detectLang(){
     if (window.IU_FORCE_LANG && LANGS.indexOf(window.IU_FORCE_LANG) !== -1) return window.IU_FORCE_LANG;
+    // motori di ricerca e assistenti IA: la pagina resta nella sua lingua (niente traduzione automatica),
+    // altrimenti Googlebot (browser in inglese) vede le pagine italiane tradotte e le scambia per doppioni di /en/
+    var pageLang = (document.documentElement.lang || 'it').slice(0,2).toLowerCase();
+    if (/bot|crawl|spider|slurp|google-inspectiontool|googleother|lighthouse|bingpreview|gptbot|chatgpt|oai-searchbot|claude|perplexity|facebookexternalhit/i.test(navigator.userAgent || '')
+        && LANGS.indexOf(pageLang) !== -1) return pageLang;
     try {
       var saved = localStorage.getItem(STORAGE_KEY);
       if (saved && LANGS.indexOf(saved) !== -1) return saved;
