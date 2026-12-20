@@ -314,7 +314,7 @@ def build(key, lang):
     out += '<section class="page-hero">\n  <div class="eyebrow">%s</div>\n  <h1>%s</h1>\n  <p>%s</p>\n</section>\n\n' % (P['eyebrow'], html.escape(P['h1'], quote=False), P['sub'])
     out += '<main class="vp-wrap">\n' + body + '\n</main>\n'
     out += footer + '\n' + menu_script + '\n'
-    out += '<script src="/assets/chat-widget.js"></script>\n<script src="/assets/reveal.js"></script>\n<script src="/assets/translations.js"></script>\n<script src="/assets/i18n.js"></script>\n'
+    out += '<script src="/assets/chat-widget.js"></script>\n<script src="/assets/reveal.js"></script>\n<script src="/assets/translations.js"></script>\n<script src="/assets/i18n.js?v=20261220"></script>\n'
     out += '<script>window.IU_FORCE_LANG="%s";</script>\n</body>\n</html>\n' % lang
     return out
 
