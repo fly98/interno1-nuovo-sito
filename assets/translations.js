@@ -3,6 +3,7 @@ window.IU_I18N = {
   it: {
     nav_home:"Home", nav_camere:"Camere", nav_dove:"Dove siamo", nav_roma:"Roma", nav_info:"Info", nav_contatti:"Contatti", nav_prenota:"Prenota",
     bk_eyebrow:"Prenotazione diretta, senza commissioni", bk_title:"Prenota il tuo soggiorno", bk_sub:"Scegli le date e la camera direttamente qui sotto — nessun passaggio da altri siti.", bk_scroll_hint:"↕ Scorri dentro il riquadro per vedere tutte le camere disponibili", bk_open_full:"Preferisci a schermo intero? Apri la prenotazione in una nuova pagina ↗",
+    bk_why_title:"Perché prenotare direttamente", bk_why1:"Nessuna commissione di intermediari: prenoti con noi, senza passare da Booking o altri portali.", bk_why2:"Due indirizzi a Roma: Via Campaldino 6 (Piazza Bologna) e Via Lorenzo il Magnifico 158 (Stazione Tiburtina, metro B).", bk_why3:"Self check-in H24: puoi arrivare a qualsiasi ora.", bk_why4:"Camere con bagno privato, aria condizionata, smart TV con Netflix e angolo cottura.", bk_why5:"Animali ammessi gratuitamente. Colazione non inclusa (bar a 50 m).", bk_why_q:"Dubbi prima di prenotare? Scrivici su WhatsApp al +39 392 299 9914 o a info@interno1.it.",
     foot_tagline:"InternoUno — A Roma dal 2007",
     foot_addr:"Via Campaldino 6 · Via Lorenzo il Magnifico 158, 00162 Roma",
     ct_eyebrow:"Siamo qui per te", ct_title:"Contatti",
@@ -316,6 +317,7 @@ window.IU_I18N = {
   en: {
     nav_home:"Home", nav_camere:"Rooms", nav_dove:"Location", nav_roma:"Rome", nav_info:"Info", nav_contatti:"Contact", nav_prenota:"Book now",
     bk_eyebrow:"Direct booking, no commission", bk_title:"Book your stay", bk_sub:"Choose your dates and room right below — no redirect to other sites.", bk_scroll_hint:"↕ Scroll inside the box to see all available rooms", bk_open_full:"Prefer full screen? Open the booking in a new page ↗",
+    bk_why_title:"Why book direct", bk_why1:"No intermediary commission: you book with us, without going through Booking or other portals.", bk_why2:"Two addresses in Rome: Via Campaldino 6 (Piazza Bologna) and Via Lorenzo il Magnifico 158 (Tiburtina Station, Metro B).", bk_why3:"24/7 self check-in: arrive at any time.", bk_why4:"Rooms with private bathroom, air conditioning, smart TV with Netflix and kitchenette.", bk_why5:"Pets welcome at no extra charge. Breakfast not included (café 50 m away).", bk_why_q:"Questions before booking? Message us on WhatsApp at +39 392 299 9914 or write to info@interno1.it.",
     foot_tagline:"InternoUno — In Rome since 2007",
     foot_addr:"Via Campaldino 6 · Via Lorenzo il Magnifico 158, 00162 Rome",
     ct_eyebrow:"We're here for you", ct_title:"Contact",
@@ -629,6 +631,7 @@ window.IU_I18N = {
   es: {
     nav_home:"Inicio", nav_camere:"Habitaciones", nav_dove:"Ubicación", nav_roma:"Roma", nav_info:"Info", nav_contatti:"Contacto", nav_prenota:"Reservar",
     bk_eyebrow:"Reserva directa, sin comisiones", bk_title:"Reserva tu estancia", bk_sub:"Elige las fechas y la habitación aquí abajo — sin pasar por otros sitios.", bk_scroll_hint:"↕ Desplázate dentro del recuadro para ver todas las habitaciones disponibles", bk_open_full:"¿Prefieres pantalla completa? Abre la reserva en una nueva página ↗",
+    bk_why_title:"Por qué reservar directamente", bk_why1:"Sin comisiones de intermediarios: reservas con nosotros, sin pasar por Booking u otros portales.", bk_why2:"Dos direcciones en Roma: Via Campaldino 6 (Piazza Bologna) y Via Lorenzo il Magnifico 158 (estación Tiburtina, metro B).", bk_why3:"Self check-in 24 h: puedes llegar a cualquier hora.", bk_why4:"Habitaciones con baño privado, aire acondicionado, smart TV con Netflix y cocina americana.", bk_why5:"Mascotas admitidas gratis. Desayuno no incluido (bar a 50 m).", bk_why_q:"¿Dudas antes de reservar? Escríbenos por WhatsApp al +39 392 299 9914 o a info@interno1.it.",
     foot_tagline:"InternoUno — En Roma desde 2007",
     foot_addr:"Via Campaldino 6 · Via Lorenzo il Magnifico 158, 00162 Roma",
     ct_eyebrow:"Estamos aquí para ti", ct_title:"Contacto",
@@ -942,6 +945,7 @@ window.IU_I18N = {
   fr: {
     nav_home:"Accueil", nav_camere:"Chambres", nav_dove:"Accès", nav_roma:"Rome", nav_info:"Infos", nav_contatti:"Contact", nav_prenota:"Réserver",
     bk_eyebrow:"Réservation directe, sans commission", bk_title:"Réservez votre séjour", bk_sub:"Choisissez vos dates et votre chambre juste en dessous — sans passer par un autre site.", bk_scroll_hint:"↕ Faites défiler à l'intérieur du cadre pour voir toutes les chambres disponibles", bk_open_full:"Vous préférez le plein écran ? Ouvrez la réservation dans une nouvelle page ↗",
+    bk_why_title:"Pourquoi réserver en direct", bk_why1:"Aucune commission d'intermédiaire : vous réservez chez nous, sans passer par Booking ou d'autres sites.", bk_why2:"Deux adresses à Rome : Via Campaldino 6 (Piazza Bologna) et Via Lorenzo il Magnifico 158 (gare Tiburtina, métro B).", bk_why3:"Self check-in 24h/24 : arrivez à l'heure qui vous convient.", bk_why4:"Chambres avec salle de bain privée, climatisation, smart TV avec Netflix et coin cuisine.", bk_why5:"Animaux acceptés gratuitement. Petit-déjeuner non inclus (bar à 50 m).", bk_why_q:"Une question avant de réserver ? Écrivez-nous sur WhatsApp au +39 392 299 9914 ou à info@interno1.it.",
     foot_tagline:"InternoUno — À Rome depuis 2007",
     foot_addr:"Via Campaldino 6 · Via Lorenzo il Magnifico 158, 00162 Rome",
     ct_eyebrow:"Nous sommes là pour vous", ct_title:"Contact",
@@ -1255,6 +1259,7 @@ window.IU_I18N = {
   de: {
     nav_home:"Start", nav_camere:"Zimmer", nav_dove:"Anfahrt", nav_roma:"Rom", nav_info:"Info", nav_contatti:"Kontakt", nav_prenota:"Buchen",
     bk_eyebrow:"Direkte Buchung, keine Gebühren", bk_title:"Buchen Sie Ihren Aufenthalt", bk_sub:"Wählen Sie Datum und Zimmer direkt hier unten — ohne Umweg über andere Seiten.", bk_scroll_hint:"↕ Scrollen Sie innerhalb des Rahmens, um alle verfügbaren Zimmer zu sehen", bk_open_full:"Lieber im Vollbild? Buchung auf einer neuen Seite öffnen ↗",
+    bk_why_title:"Warum direkt buchen", bk_why1:"Keine Vermittlungsprovision: Sie buchen direkt bei uns, ohne Booking oder andere Portale.", bk_why2:"Zwei Adressen in Rom: Via Campaldino 6 (Piazza Bologna) und Via Lorenzo il Magnifico 158 (Bahnhof Tiburtina, Metro B).", bk_why3:"Self-Check-in rund um die Uhr: Anreise zu jeder Zeit möglich.", bk_why4:"Zimmer mit eigenem Bad, Klimaanlage, Smart-TV mit Netflix und Kochnische.", bk_why5:"Haustiere kostenlos willkommen. Frühstück nicht inbegriffen (Bar 50 m entfernt).", bk_why_q:"Fragen vor der Buchung? Schreiben Sie uns per WhatsApp an +39 392 299 9914 oder an info@interno1.it.",
     foot_tagline:"InternoUno — In Rom seit 2007",
     foot_addr:"Via Campaldino 6 · Via Lorenzo il Magnifico 158, 00162 Rom",
     ct_eyebrow:"Wir sind für Sie da", ct_title:"Kontakt",
@@ -1568,6 +1573,7 @@ window.IU_I18N = {
   pt: {
     nav_home:"Início", nav_camere:"Quartos", nav_dove:"Localização", nav_roma:"Roma", nav_info:"Info", nav_contatti:"Contato", nav_prenota:"Reservar",
     bk_eyebrow:"Reserva direta, sem comissões", bk_title:"Reserve a sua estadia", bk_sub:"Escolha as datas e o quarto aqui em baixo — sem passar por outros sites.", bk_scroll_hint:"↕ Deslize dentro da caixa para ver todos os quartos disponíveis", bk_open_full:"Prefere em ecrã inteiro? Abra a reserva numa nova página ↗",
+    bk_why_title:"Porquê reservar diretamente", bk_why1:"Sem comissões de intermediários: reserva connosco, sem passar pelo Booking ou outros portais.", bk_why2:"Duas moradas em Roma: Via Campaldino 6 (Piazza Bologna) e Via Lorenzo il Magnifico 158 (estação Tiburtina, metro B).", bk_why3:"Self check-in 24 h: pode chegar a qualquer hora.", bk_why4:"Quartos com casa de banho privada, ar condicionado, smart TV com Netflix e kitchenette.", bk_why5:"Animais aceites gratuitamente. Pequeno-almoço não incluído (café a 50 m).", bk_why_q:"Dúvidas antes de reservar? Escreva-nos por WhatsApp para +39 392 299 9914 ou para info@interno1.it.",
     foot_tagline:"InternoUno — Em Roma desde 2007",
     foot_addr:"Via Campaldino 6 · Via Lorenzo il Magnifico 158, 00162 Roma",
     ct_eyebrow:"Estamos aqui para si", ct_title:"Contato",
@@ -1881,6 +1887,7 @@ window.IU_I18N = {
   zh: {
     nav_home:"首页", nav_camere:"房间", nav_dove:"位置", nav_roma:"罗马", nav_info:"信息", nav_contatti:"联系", nav_prenota:"预订",
     bk_eyebrow:"直接预订，无手续费", bk_title:"预订您的住宿", bk_sub:"在下方直接选择日期和房间——无需跳转到其他网站。", bk_scroll_hint:"↕ 在框内滚动以查看所有可用房间", bk_open_full:"想要全屏？在新页面中打开预订 ↗",
+    bk_why_title:"为什么直接预订", bk_why1:"没有中介佣金：直接向我们预订，无需通过Booking或其他平台。", bk_why2:"罗马两处地址：Via Campaldino 6（博洛尼亚广场）和 Via Lorenzo il Magnifico 158（蒂布尔蒂纳火车站，地铁B线）。", bk_why3:"24小时自助入住：任何时间都可以到达。", bk_why4:"客房配有独立卫浴、空调、带Netflix的智能电视和小厨房。", bk_why5:"宠物免费入住。不含早餐（50米外有咖啡馆）。", bk_why_q:"预订前有疑问？请通过WhatsApp联系 +39 392 299 9914 或发邮件至 info@interno1.it。",
     foot_tagline:"InternoUno — 自2007年起在罗马",
     foot_addr:"Via Campaldino 6 · Via Lorenzo il Magnifico 158, 00162 罗马",
     ct_eyebrow:"我们随时为您服务", ct_title:"联系我们",
