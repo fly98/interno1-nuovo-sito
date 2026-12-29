@@ -86,7 +86,7 @@ PAGES[('sapienza', 'it')] = dict(
 <li>Colazione non inclusa (bar a 50 m)</li>
 </ul>
 
-<p><a class="vp-cta" href="/prenota/">Prenota direttamente</a><a class="vp-cta alt" href="/campaldino/">Camere Via Campaldino</a><a class="vp-cta alt" href="/lorenzo/">Camere Deluxe</a></p>
+<p><a class="vp-cta" href="/prenota/">Prenota direttamente</a><a class="vp-cta alt" href="/camere/#campaldino">Camere Via Campaldino</a><a class="vp-cta alt" href="/camere/#lorenzo">Camere Deluxe</a></p>
 
 <h2>Domande frequenti</h2>
 <div class="vp-faq">
@@ -142,7 +142,7 @@ PAGES[('tiburtina', 'it')] = dict(
 <li>Colazione non inclusa (bar a 50 m)</li>
 </ul>
 
-<p><a class="vp-cta" href="/prenota/">Prenota direttamente</a><a class="vp-cta alt" href="/lorenzo/">Camere Deluxe</a><a class="vp-cta alt" href="/dove-siamo/">Come raggiungerci</a></p>
+<p><a class="vp-cta" href="/prenota/">Prenota direttamente</a><a class="vp-cta alt" href="/camere/#lorenzo">Camere Deluxe</a><a class="vp-cta alt" href="/dove-siamo/">Come raggiungerci</a></p>
 
 <h2>Domande frequenti</h2>
 <div class="vp-faq">
@@ -195,7 +195,7 @@ PAGES[('sapienza', 'en')] = dict(
 <li>Breakfast not included (café 50 m away)</li>
 </ul>
 
-<p><a class="vp-cta" href="/en/prenota/">Book direct</a><a class="vp-cta alt" href="/campaldino/">Rooms Via Campaldino</a><a class="vp-cta alt" href="/lorenzo/">Deluxe rooms</a></p>
+<p><a class="vp-cta" href="/en/prenota/">Book direct</a><a class="vp-cta alt" href="/en/camere/#campaldino">Rooms Via Campaldino</a><a class="vp-cta alt" href="/en/camere/#lorenzo">Deluxe rooms</a></p>
 
 <h2>Frequently asked questions</h2>
 <div class="vp-faq">
@@ -251,7 +251,7 @@ PAGES[('tiburtina', 'en')] = dict(
 <li>Breakfast not included (café 50 m away)</li>
 </ul>
 
-<p><a class="vp-cta" href="/en/prenota/">Book direct</a><a class="vp-cta alt" href="/lorenzo/">Deluxe rooms</a><a class="vp-cta alt" href="/en/dove-siamo/">How to find us</a></p>
+<p><a class="vp-cta" href="/en/prenota/">Book direct</a><a class="vp-cta alt" href="/en/camere/#lorenzo">Deluxe rooms</a><a class="vp-cta alt" href="/en/dove-siamo/">How to find us</a></p>
 
 <h2>Frequently asked questions</h2>
 <div class="vp-faq">
@@ -292,7 +292,7 @@ def build(key, lang):
     d = html.escape(P['desc'], quote=True)
     hl = (header
           if lang == 'it'
-          else re.sub(r'href="/(?!assets)([^"]*)"', lambda m: 'href="/en/' + m.group(1) + '"' if m.group(1) else 'href="/en/"', header))
+          else re.sub(r'href="/(?!assets)([^"]*)"', lambda m: ('href="/en/' + m.group(1) + '"' if os.path.exists(os.path.join(ROOT,'en',m.group(1),'index.html')) else m.group(0)) if m.group(1) else 'href="/en/"', header))
     hl = hl.replace('class="on" ', '').replace(' class="on"', '')
     hl = hl.replace('<div id="iu-lang-switch"></div>', '')
     # onclick sul logo
